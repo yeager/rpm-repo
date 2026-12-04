@@ -2,7 +2,7 @@
 
 RPM packages for Linux tools and apps, published via GitHub Pages.
 
-The repository currently contains **314 RPM packages**, including:
+The repository currently contains **315 RPM packages**, including:
 - ANPR Viewer
 - PaintBrush
 - Signal Lantern
@@ -102,4 +102,10 @@ sudo dnf install gnome-shell-extension-system-monitor
 ```
 
 The release also includes a Debian package and standalone GNOME extension bundle: [v1.0.5 release](https://github.com/yeager/system-monitor-extension/releases/tag/v1.0.5).
+## Install OBD2 Viewer
 
+OBD2 Viewer 0.3.0 provides GNOME-based OBD-II diagnostics, a local demo mode, scan history, and Swedish translations. The RPM installs the `python3-OBD` backend dependency.
+
+```bash
+sudo dnf install obd2-viewer
+```
