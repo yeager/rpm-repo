@@ -58,10 +58,11 @@ sudo dnf install axels-spel
 
 ```bash
 sudo dnf upgrade --refresh svlang
-sudo dnf install swedish-tm swedish-foss-terminology po-translate
+sudo dnf install hunspell-sv swedish-tm swedish-foss-terminology po-translate
 ```
 
 - `svlang-0.2.0-2.noarch.rpm` includes both lexicons and the corrected language checks.
+- `hunspell-sv-2026.12.05-1.noarch.rpm` provides the current reviewed Swedish Hunspell dictionaries.
 - `swedish-tm-20260918-1.noarch.rpm` installs the repaired PO/TMX data in `/usr/share/swedish-tm/`.
 - `swedish-foss-terminology-20260918-1.noarch.rpm` installs the corrected termbank and export script in `/usr/share/swedish-foss-terminology/`.
 - `po-translate-1.6.2-1.noarch.rpm` contains the current DeepL compatibility updates.
