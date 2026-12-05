@@ -84,14 +84,6 @@
     "url": "https://github.com/yeager/hardware/releases/download/v0.2.1/hardware-0.2.1-1.noarch.rpm"
   },
   {
-    "repo": "yeager/hunspell-sv",
-    "tag": "v2026.11.16",
-    "name": "hunspell-sv-2026.11.16-1.noarch.rpm",
-    "size": 2053739,
-    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.11.16/hunspell-sv-2026.11.16-1.noarch.rpm",
-    "sha256": "2552e2c4245698b8d8433d28f4a0c2ce923a23309fc1bb994e711519b5afdda1"
-  },
-  {
     "repo": "yeager/iphone-import",
     "tag": "v0.1.0",
     "name": "iphone-import-0.1.0-1.noarch.rpm",
@@ -444,5 +436,13 @@
     "name": "obd2-viewer-0.3.0-1.noarch.rpm",
     "size": 517789,
     "url": "https://github.com/yeager/obd2-viewer/releases/download/v0.3.0/obd2-viewer-0.3.0-1.noarch.rpm"
+  },
+  {
+    "repo": "yeager/hunspell-sv",
+    "tag": "v2026.12.05",
+    "name": "hunspell-sv-2026.12.05-1.noarch.rpm",
+    "size": 2076654,
+    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.05/hunspell-sv-2026.12.05-1.noarch.rpm",
+    "sha256": "9f2f61679890ecf819f2b2c6b53263c6ef34f900134355a74a8867c1e0b48c8e"
   }
 ]
