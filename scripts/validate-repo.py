@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Verify RPM metadata and every referenced package checksum before publishing."""
 import gzip
+import json
 import hashlib
 from pathlib import Path
 import subprocess
+import urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,7 +34,23 @@ packages = primary.findall('p:package', NS)
 assert len(packages) == int(primary.get('packages'))
 indexed = set()
 for package in packages:
-    name = package.find('p:location', NS).get('href')
+    location = package.find('p:location', NS)
+    name = location.get('href')
+    if base := location.get('{http://www.w3.org/XML/1998/namespace}base'):
+        prefix = 'https://github.com/yeager/rpm-repo/releases/download/'
+        assert base.startswith(prefix), base
+        tag = base.removeprefix(prefix).removesuffix('/')
+        assert tag.startswith('harbortownrollabout-v') and '/' not in tag, tag
+        assert package.findtext('p:name', namespaces=NS) == 'harbortown'
+        api = f'https://api.github.com/repos/yeager/rpm-repo/releases/tags/{tag}'
+        request = urllib.request.Request(api, headers={'User-Agent': 'yeager-rpm-repo-validator'})
+        with urllib.request.urlopen(request, timeout=30) as response:
+            assets = json.load(response)['assets']
+        asset = next(item for item in assets if item['browser_download_url'] == base + name)
+        checksum = package.find('p:checksum', NS)
+        assert f"{checksum.get('type')}:{checksum.text}" == asset['digest'], name
+        assert int(package.find('p:size', NS).get('package')) == asset['size'], name
+        continue
     assert name not in indexed, name
     indexed.add(name)
     path = (ROOT / name).resolve()

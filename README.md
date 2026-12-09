@@ -16,6 +16,11 @@ sudo dnf config-manager addrepo --from-repofile=https://yeager.github.io/rpm-rep
 sudo dnf makecache
 ```
 
+## Harbor Town Rollabout
+
+With the Yeager RPM repository enabled, run `sudo dnf install harbortown`.
+The repository index points to the full RPM stored in this repository's release assets.
+
 ## Install Signal Lantern
 
 ```bash

@@ -30,6 +30,16 @@ jobs:
           sudo apt-get install -y rpm createrepo-c zstd
       - name: Import pinned release assets and rebuild metadata
         run: python3 scripts/import-release-rpms.py
+      - name: Mirror and index Harbor Town Rollabout
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          scratch=$(mktemp -d)
+          trap 'rm -rf "$scratch"' EXIT
+          mirror=$(bash scripts/mirror-harbortown.sh rpm "$scratch")
+          IFS=$'\t' read -r file digest base <<< "$mirror"
+          python3 scripts/index-harbortown-rpm.py "$scratch/$file" "$base"
       - name: Validate repository
         run: python3 scripts/validate-repo.py
       - name: Check GitHub Pages artifact size
