@@ -444,5 +444,21 @@
     "size": 2076654,
     "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.05/hunspell-sv-2026.12.05-1.noarch.rpm",
     "sha256": "9f2f61679890ecf819f2b2c6b53263c6ef34f900134355a74a8867c1e0b48c8e"
+  },
+  {
+    "repo": "yeager/l10n-lint",
+    "tag": "v1.23.37",
+    "name": "l10n-lint-1.23.37-1.noarch.rpm",
+    "size": 268007,
+    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.37/l10n-lint-1.23.37-1.noarch.rpm",
+    "sha256": "87d25dec62100d64c3c6b5730392b76f74b160524ee2be6dca7cadadf8cdbefd"
+  },
+  {
+    "repo": "yeager/swedish-tm",
+    "tag": "v1.1.35",
+    "name": "swedish-tm-20261215-1.noarch.rpm",
+    "size": 77286291,
+    "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.35/swedish-tm-20261215-1.noarch.rpm",
+    "sha256": "7a901fcd42f966ebd3e41958d0d10b1b6045947e528b5a58767e96e39c9b47f2"
   }
 ]
