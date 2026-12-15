@@ -36,6 +36,9 @@ jobs:
         with:
           path: '.'
       
+      - name: Wait for Pages artifact registration
+        run: sleep 30
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
