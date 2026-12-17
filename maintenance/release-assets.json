@@ -1,5 +1,28 @@
 [
   {
+    "repo": "yeager/OpenCaptive",
+    "tag": "v1.1.127",
+    "name": "opencaptive-1.1.127.x86_64.rpm",
+    "size": 5529219,
+    "url": "https://github.com/yeager/OpenCaptive/releases/download/v1.1.127/opencaptive-1.1.127.x86_64.rpm"
+  },
+  {
+    "repo": "yeager/anpr-viewer",
+    "tag": "v0.4.1",
+    "name": "anpr-viewer-0.4.1-1.noarch.rpm",
+    "size": 32080,
+    "url": "https://github.com/yeager/anpr-viewer/releases/download/v0.4.1/anpr-viewer-0.4.1-1.noarch.rpm",
+    "sha256": "81a4f7c78fa29a7e0514970150bc09185d60371a2ae8198e5c6592193453626a"
+  },
+  {
+    "repo": "yeager/aspell-sv",
+    "tag": "v2026.12.17",
+    "name": "aspell-sv-2026.12.17-1.fc44.x86_64.rpm",
+    "size": 9042658,
+    "url": "https://github.com/yeager/aspell-sv/releases/download/v2026.12.17/aspell-sv-2026.12.17-1.fc44.x86_64.rpm",
+    "sha256": "d4dc29301ea300bcc0fa821c1e0bebfa8b6988c36f83256af5ba739ed45cacff"
+  },
+  {
     "repo": "yeager/asterisk-prompts-sv",
     "tag": "v0.1.0-anton",
     "name": "asterisk-prompt-sv-anton.rpm",
@@ -14,11 +37,92 @@
     "url": "https://github.com/yeager/autismapps/releases/download/v0.3.0/autismappar-0.3.0-1.fc43.noarch.rpm"
   },
   {
+    "repo": "yeager/beloningskartan",
+    "tag": "v0.1.8",
+    "name": "beloningskartan-0.1.8-1.noarch.rpm",
+    "size": 26280,
+    "url": "https://github.com/yeager/beloningskartan/releases/download/v0.1.8/beloningskartan-0.1.8-1.noarch.rpm",
+    "sha256": "8bdacd900bf626421478ef76a4d832df03d37f941aa07d712d48505f9b778ed8"
+  },
+  {
+    "repo": "yeager/berattarverkstan",
+    "tag": "v0.1.1",
+    "name": "berattarverkstan-0.1.1-1.noarch.rpm",
+    "size": 14273,
+    "url": "https://github.com/yeager/berattarverkstan/releases/download/v0.1.1/berattarverkstan-0.1.1-1.noarch.rpm",
+    "sha256": "698b6f37b3cbd51889365da494dca1e6ab48af63ec60a63295831200ea897a0d"
+  },
+  {
+    "repo": "yeager/bildquiz",
+    "tag": "v1.0.1",
+    "name": "bildquiz-1.0.1-1.noarch.rpm",
+    "size": 14472,
+    "url": "https://github.com/yeager/bildquiz/releases/download/v1.0.1/bildquiz-1.0.1-1.noarch.rpm",
+    "sha256": "8e0985d7f56ca2be30a198e61625906703ce293397fa511b29b4a2ceb165099a"
+  },
+  {
+    "repo": "yeager/bildstod",
+    "tag": "v0.4.9",
+    "name": "bildstod-0.4.9-1.noarch.rpm",
+    "size": 499490,
+    "url": "https://github.com/yeager/bildstod/releases/download/v0.4.9/bildstod-0.4.9-1.noarch.rpm",
+    "sha256": "969d17eecca8a6dda1b6dcf6149c94a3395adbfadaa141a5376e95efb354e27f"
+  },
+  {
+    "repo": "yeager/cldr-viewer",
+    "tag": "v0.1.10",
+    "name": "cldr-viewer-0.1.10-1.noarch.rpm",
+    "size": 149002,
+    "url": "https://github.com/yeager/cldr-viewer/releases/download/v0.1.10/cldr-viewer-0.1.10-1.noarch.rpm",
+    "sha256": "a520ef19faf8591a5cf97c0d554b96fdf70d0e7e8f68b7210c1d1095785c7663"
+  },
+  {
+    "repo": "yeager/commonvoice-status",
+    "tag": "v0.2.1",
+    "name": "commonvoice-status-0.2.1-1.noarch.rpm",
+    "size": 78798,
+    "url": "https://github.com/yeager/commonvoice-status/releases/download/v0.2.1/commonvoice-status-0.2.1-1.noarch.rpm",
+    "sha256": "8096cf4a25332d31975bae3bbfbf52f331704d68d60fa76eec0fc19c055d4874"
+  },
+  {
     "repo": "yeager/cve-monitor",
-    "tag": "v0.3.6",
-    "name": "cve-monitor-0.3.6-1.fc43.noarch.rpm",
-    "size": 30686,
-    "url": "https://github.com/yeager/cve-monitor/releases/download/v0.3.6/cve-monitor-0.3.6-1.fc43.noarch.rpm"
+    "tag": "v0.3.7",
+    "name": "cve-monitor-0.3.7-1.noarch.rpm",
+    "size": 54297,
+    "url": "https://github.com/yeager/cve-monitor/releases/download/v0.3.7/cve-monitor-0.3.7-1.noarch.rpm",
+    "sha256": "c598fc435b6cb71e2e45440b62062ef71ef0e28eca690afabced8e11cc833ab6"
+  },
+  {
+    "repo": "yeager/debconf-translator",
+    "tag": "v0.4.2",
+    "name": "debconf-translator-0.4.2-1.noarch.rpm",
+    "size": 46948,
+    "url": "https://github.com/yeager/debconf-translator/releases/download/v0.4.2/debconf-translator-0.4.2-1.noarch.rpm",
+    "sha256": "0cbd9c30d9a903065b7160e8c16da404be9fe2ca5944ee7b551facf19052a8ff"
+  },
+  {
+    "repo": "yeager/desktop-editor",
+    "tag": "v0.2.10",
+    "name": "desktop-editor-0.2.10-1.noarch.rpm",
+    "size": 107713,
+    "url": "https://github.com/yeager/desktop-editor/releases/download/v0.2.10/desktop-editor-0.2.10-1.noarch.rpm",
+    "sha256": "a7f4bf32d8b590cea3a7a8d5dd27d20f8cc124a9681b677c58d59dacdc508c6e"
+  },
+  {
+    "repo": "yeager/efterharmaren",
+    "tag": "v0.1.1",
+    "name": "efterharmaren-0.1.1-1.noarch.rpm",
+    "size": 14158,
+    "url": "https://github.com/yeager/efterharmaren/releases/download/v0.1.1/efterharmaren-0.1.1-1.noarch.rpm",
+    "sha256": "0ff47229db35e620a677d9e34e94b74949372cf89aadaf069d42ebcccc20db38"
+  },
+  {
+    "repo": "yeager/elementary-l10n",
+    "tag": "v0.4.1",
+    "name": "elementary-l10n-0.4.1-1.noarch.rpm",
+    "size": 41784,
+    "url": "https://github.com/yeager/elementary-l10n/releases/download/v0.4.1/elementary-l10n-0.4.1-1.noarch.rpm",
+    "sha256": "236628d2008250d1b75d85ee4f92f5ca2469023977d57377dcd8557f34403b44"
   },
   {
     "repo": "yeager/firestaff",
@@ -35,11 +139,107 @@
     "url": "https://github.com/yeager/firestaff/releases/download/v3.0.426/firestaff-3.0.426.x86_64.rpm"
   },
   {
+    "repo": "yeager/firewall-manager",
+    "tag": "v0.1.5",
+    "name": "firewall-manager-0.1.5-1.noarch.rpm",
+    "size": 25428,
+    "url": "https://github.com/yeager/firewall-manager/releases/download/v0.1.5/firewall-manager-0.1.5-1.noarch.rpm",
+    "sha256": "566bb527b75ab44891b3cda687419c181a0703c29bb951e6ea0c0fbef3b9e773"
+  },
+  {
+    "repo": "yeager/flaggleken",
+    "tag": "v1.0.1",
+    "name": "flaggleken-1.0.1-1.noarch.rpm",
+    "size": 21946,
+    "url": "https://github.com/yeager/flaggleken/releases/download/v1.0.1/flaggleken-1.0.1-1.noarch.rpm",
+    "sha256": "916d75bf77cdd8d803acdb0e31ad6c9751e8d03ac119324b9e35dad2c99a6a1e"
+  },
+  {
+    "repo": "yeager/font-preview",
+    "tag": "v0.2.10",
+    "name": "font-preview-0.2.10-1.noarch.rpm",
+    "size": 94316,
+    "url": "https://github.com/yeager/font-preview/releases/download/v0.2.10/font-preview-0.2.10-1.noarch.rpm",
+    "sha256": "b94a0413c08c3144c15e8cbdb404ec187f33a9acd37a9f04737a439d2ace1b9c"
+  },
+  {
+    "repo": "yeager/formspelet",
+    "tag": "v1.0.1",
+    "name": "formspelet-1.0.1-1.noarch.rpm",
+    "size": 13390,
+    "url": "https://github.com/yeager/formspelet/releases/download/v1.0.1/formspelet-1.0.1-1.noarch.rpm",
+    "sha256": "6a31e7b1b783fe1bb3b88140f4dbaa30e567dc2b9e91f6badab38ea175060fb6"
+  },
+  {
+    "repo": "yeager/freeipa-manager",
+    "tag": "v0.2.1",
+    "name": "freeipa-manager-0.2.1-1.noarch.rpm",
+    "size": 55440,
+    "url": "https://github.com/yeager/freeipa-manager/releases/download/v0.2.1/freeipa-manager-0.2.1-1.noarch.rpm",
+    "sha256": "984b92277ed9e5ce46d116feca810e5dc20b8981bad162764843da7de11cc9ba"
+  },
+  {
     "repo": "yeager/gnome-cloud-sync",
     "tag": "v0.4.2",
     "name": "ubuntu-cloud-sync-0.4.2-1.noarch.rpm",
     "size": 32925,
     "url": "https://github.com/yeager/gnome-cloud-sync/releases/download/v0.4.2/ubuntu-cloud-sync-0.4.2-1.noarch.rpm"
+  },
+  {
+    "repo": "yeager/hardware",
+    "tag": "v0.2.2",
+    "name": "hardware-0.2.2-1.noarch.rpm",
+    "size": 300302,
+    "url": "https://github.com/yeager/hardware/releases/download/v0.2.2/hardware-0.2.2-1.noarch.rpm",
+    "sha256": "4c5e8911b3e6a146e0c442c3a36c88f02a087a6424c84d524a189d49218574b7"
+  },
+  {
+    "repo": "yeager/hunspell-sv",
+    "tag": "v2026.12.17",
+    "name": "hunspell-sv-2026.12.17-1.noarch.rpm",
+    "size": 1264922,
+    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.17/hunspell-sv-2026.12.17-1.noarch.rpm",
+    "sha256": "ee98b37d71e7f027fcc5553dce1ca1d1024f714988a4a2079ba7c4b788f99dd4"
+  },
+  {
+    "repo": "yeager/kanslokartan",
+    "tag": "v0.1.8",
+    "name": "kanslokartan-0.1.8-1.noarch.rpm",
+    "size": 26533,
+    "url": "https://github.com/yeager/kanslokartan/releases/download/v0.1.8/kanslokartan-0.1.8-1.noarch.rpm",
+    "sha256": "898a5e52ffd82a671fd3b57c98393bd237e06897577d73e3f513cd73e22a9642"
+  },
+  {
+    "repo": "yeager/l10n-glossary",
+    "tag": "v0.2.11",
+    "name": "l10n-glossary-0.2.11-1.noarch.rpm",
+    "size": 42826,
+    "url": "https://github.com/yeager/l10n-glossary/releases/download/v0.2.11/l10n-glossary-0.2.11-1.noarch.rpm",
+    "sha256": "45c4610bdc20a05aba4a9db665cded197c5edcfd81eaf2cc607abb41fc0aea5a"
+  },
+  {
+    "repo": "yeager/l10n-lint",
+    "tag": "v1.23.37",
+    "name": "l10n-lint-1.23.37-1.noarch.rpm",
+    "size": 268007,
+    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.37/l10n-lint-1.23.37-1.noarch.rpm",
+    "sha256": "87d25dec62100d64c3c6b5730392b76f74b160524ee2be6dca7cadadf8cdbefd"
+  },
+  {
+    "repo": "yeager/l10n-preview",
+    "tag": "v0.2.8",
+    "name": "l10n-preview-0.2.8-1.noarch.rpm",
+    "size": 62771,
+    "url": "https://github.com/yeager/l10n-preview/releases/download/v0.2.8/l10n-preview-0.2.8-1.noarch.rpm",
+    "sha256": "d10eaff70129cac298235afdfedb37589c8a62f714300a3deaba0c16c6e5b900"
+  },
+  {
+    "repo": "yeager/langpack-inspector",
+    "tag": "v0.2.10",
+    "name": "langpack-inspector-0.2.10-1.noarch.rpm",
+    "size": 61959,
+    "url": "https://github.com/yeager/langpack-inspector/releases/download/v0.2.10/langpack-inspector-0.2.10-1.noarch.rpm",
+    "sha256": "4f3271c8a7206c0b15f258ee510a5d961f4e706d2eb71ce6e08f5e1aabfc683b"
   },
   {
     "repo": "yeager/levande-screensaver",
@@ -49,11 +249,139 @@
     "url": "https://github.com/yeager/levande-screensaver/releases/download/v0.1.0/levande-screensaver-0.1.0-1.noarch.rpm"
   },
   {
-    "repo": "yeager/OpenCaptive",
-    "tag": "v1.1.127",
-    "name": "opencaptive-1.1.127.x86_64.rpm",
-    "size": 5529219,
-    "url": "https://github.com/yeager/OpenCaptive/releases/download/v1.1.127/opencaptive-1.1.127.x86_64.rpm"
+    "repo": "yeager/libretranslate-gui",
+    "tag": "v0.2.8",
+    "name": "libretranslate-gui-0.2.8-1.noarch.rpm",
+    "size": 57110,
+    "url": "https://github.com/yeager/libretranslate-gui/releases/download/v0.2.8/libretranslate-gui-0.2.8-1.noarch.rpm",
+    "sha256": "1c5e96f14bcb319997f233cc86875f5b1087a015f88d114661c38e03afb5b6f8"
+  },
+  {
+    "repo": "yeager/ljudjakten",
+    "tag": "v1.0.1",
+    "name": "ljudjakten-1.0.1-1.noarch.rpm",
+    "size": 15119,
+    "url": "https://github.com/yeager/ljudjakten/releases/download/v1.0.1/ljudjakten-1.0.1-1.noarch.rpm",
+    "sha256": "3f5dd3cd44e90fcaf0e89674c89448a5cf9c4789624c68b66a126104057990ba"
+  },
+  {
+    "repo": "yeager/ljudladan",
+    "tag": "v0.1.7",
+    "name": "ljudladan-0.1.7-1.noarch.rpm",
+    "size": 25175,
+    "url": "https://github.com/yeager/ljudladan/releases/download/v0.1.7/ljudladan-0.1.7-1.noarch.rpm",
+    "sha256": "530314ecfb266a3a147e7cb98627ea331137acb1df9c747ec8488f6e24ff34b9"
+  },
+  {
+    "repo": "yeager/ljudlotteriet",
+    "tag": "v0.1.1",
+    "name": "ljudlotteriet-0.1.1-1.noarch.rpm",
+    "size": 14195,
+    "url": "https://github.com/yeager/ljudlotteriet/releases/download/v0.1.1/ljudlotteriet-0.1.1-1.noarch.rpm",
+    "sha256": "d0ec00fe4f7520ce37edb02a7ccae7873f81dcd1975263113840d7b72c6062a3"
+  },
+  {
+    "repo": "yeager/locale-tester",
+    "tag": "v0.2.8",
+    "name": "locale-tester-0.2.8-1.noarch.rpm",
+    "size": 41265,
+    "url": "https://github.com/yeager/locale-tester/releases/download/v0.2.8/locale-tester-0.2.8-1.noarch.rpm",
+    "sha256": "13c5cd1a180e2f4d164415468976c58a500efeff34d54a7bb7ad307e4da58c4b"
+  },
+  {
+    "repo": "yeager/log-viewer",
+    "tag": "v0.1.6",
+    "name": "log-viewer-0.1.6-1.noarch.rpm",
+    "size": 21422,
+    "url": "https://github.com/yeager/log-viewer/releases/download/v0.1.6/log-viewer-0.1.6-1.noarch.rpm",
+    "sha256": "56a59e13dd0c582c6f68f6254b548ad83125e15fefa8cdfeaa6e142a4f2dd7f0"
+  },
+  {
+    "repo": "yeager/lugnarummet",
+    "tag": "v0.3.3",
+    "name": "lugnarummet-0.3.3-1.noarch.rpm",
+    "size": 24649887,
+    "url": "https://github.com/yeager/lugnarummet/releases/download/v0.3.3/lugnarummet-0.3.3-1.noarch.rpm",
+    "sha256": "d2e7471b3402904ef6199845ded49fdc1e6bc529d11a1c47d4e947d62f46e64c"
+  },
+  {
+    "repo": "yeager/minnet",
+    "tag": "v0.1.8",
+    "name": "minnet-0.1.8-1.noarch.rpm",
+    "size": 24414,
+    "url": "https://github.com/yeager/minnet/releases/download/v0.1.8/minnet-0.1.8-1.noarch.rpm",
+    "sha256": "de5222cba7793215fabd9dc51620e814d58d9035dd740c634abb6613541a3376"
+  },
+  {
+    "repo": "yeager/mittschema",
+    "tag": "v0.1.6",
+    "name": "mittschema-0.1.6-1.noarch.rpm",
+    "size": 24464,
+    "url": "https://github.com/yeager/mittschema/releases/download/v0.1.6/mittschema-0.1.6-1.noarch.rpm",
+    "sha256": "4047ed10bb58ce5a39975dc19432f32ada522185500ef8934c01f8cb60df5fb6"
+  },
+  {
+    "repo": "yeager/mungymnastiken",
+    "tag": "v0.1.1",
+    "name": "mungymnastiken-0.1.1-1.noarch.rpm",
+    "size": 14170,
+    "url": "https://github.com/yeager/mungymnastiken/releases/download/v0.1.1/mungymnastiken-0.1.1-1.noarch.rpm",
+    "sha256": "f4a35e27896e321cb9984fe33e18e32b313cd144ed9e84bab6410d6b30385845"
+  },
+  {
+    "repo": "yeager/obd2-viewer",
+    "tag": "v0.3.0",
+    "name": "obd2-viewer-0.3.0-1.noarch.rpm",
+    "size": 517789,
+    "url": "https://github.com/yeager/obd2-viewer/releases/download/v0.3.0/obd2-viewer-0.3.0-1.noarch.rpm"
+  },
+  {
+    "repo": "yeager/ordparaden",
+    "tag": "v0.1.1",
+    "name": "ordparaden-0.1.1-1.noarch.rpm",
+    "size": 14092,
+    "url": "https://github.com/yeager/ordparaden/releases/download/v0.1.1/ordparaden-0.1.1-1.noarch.rpm",
+    "sha256": "6a6e7da71b9cbb77f28aaebd723f299eafa002f55cba6e6cf22eea0154fbd531"
+  },
+  {
+    "repo": "yeager/ordverk",
+    "tag": "v0.6",
+    "name": "ordverk-0.6-1.fc44.src.rpm",
+    "size": 1359411,
+    "url": "https://github.com/yeager/ordverk/releases/download/v0.6/ordverk-0.6-1.fc44.src.rpm",
+    "sha256": "e780b5a4084275b36c5e939edc3fc50693e6a78935575ce675d169de55ccd651"
+  },
+  {
+    "repo": "yeager/ordverk",
+    "tag": "v0.7.1",
+    "name": "ordverk-0.7.1-1.fc44.noarch.rpm",
+    "size": 1335651,
+    "url": "https://github.com/yeager/ordverk/releases/download/v0.7.1/ordverk-0.7.1-1.fc44.noarch.rpm",
+    "sha256": "068435e4abed97da08ec6ec4797da8831dc9fa8843705533b43268aec1257990"
+  },
+  {
+    "repo": "yeager/pcap-viewer",
+    "tag": "v0.2.9",
+    "name": "packetlens-0.2.9-1.noarch.rpm",
+    "size": 59569,
+    "url": "https://github.com/yeager/pcap-viewer/releases/download/v0.2.9/packetlens-0.2.9-1.noarch.rpm",
+    "sha256": "1f96f70c5d30a7a519fa1c05b171f51e86f170272fcc1ee4eb46889f4c747ddb"
+  },
+  {
+    "repo": "yeager/po-translate",
+    "tag": "v1.6.3",
+    "name": "po-translate-1.6.3-1.noarch.rpm",
+    "size": 25297,
+    "url": "https://github.com/yeager/po-translate/releases/download/v1.6.3/po-translate-1.6.3-1.noarch.rpm",
+    "sha256": "28ea6b9cc4d30d229b99b022ccd36c18974335dae8ea2f3c08d239f99bb4a60f"
+  },
+  {
+    "repo": "yeager/process-explorer",
+    "tag": "v0.1.5",
+    "name": "process-explorer-0.1.5-1.noarch.rpm",
+    "size": 21458,
+    "url": "https://github.com/yeager/process-explorer/releases/download/v0.1.5/process-explorer-0.1.5-1.noarch.rpm",
+    "sha256": "15c517fe3405cad85ee1fcf53528cb5cde46e7fc8b6923873289ea7fab65e254"
   },
   {
     "repo": "yeager/project-eon",
@@ -63,11 +391,27 @@
     "url": "https://github.com/yeager/project-eon/releases/download/v0.1.7/project-eon-0.1.7-1.x86_64.rpm"
   },
   {
+    "repo": "yeager/regex-tester",
+    "tag": "v0.1.5",
+    "name": "regex-tester-0.1.5-1.noarch.rpm",
+    "size": 22041,
+    "url": "https://github.com/yeager/regex-tester/releases/download/v0.1.5/regex-tester-0.1.5-1.noarch.rpm",
+    "sha256": "4700afa894b25f86814f00efc42bcc48933390f0232b551e3ce3d4eaf46fe397"
+  },
+  {
     "repo": "yeager/rhvoice-swedish",
     "tag": "v0.1.0",
     "name": "rhvoice-language-swedish-0.1.0-1.fc43.noarch.rpm",
     "size": 19497,
     "url": "https://github.com/yeager/rhvoice-swedish/releases/download/v0.1.0/rhvoice-language-swedish-0.1.0-1.fc43.noarch.rpm"
+  },
+  {
+    "repo": "yeager/rpm-repo",
+    "tag": "gnomojo-v1.0.12",
+    "name": "gnomojo-1.0.12-1.noarch.rpm",
+    "size": 16099748,
+    "url": "https://github.com/yeager/rpm-repo/releases/download/gnomojo-v1.0.12/gnomojo-1.0.12-1.noarch.rpm",
+    "sha256": "738561d4c8035a5daad30b680f4eb51791187033c6405197645482eb5d286758"
   },
   {
     "repo": "yeager/signal-lantern",
@@ -84,82 +428,20 @@
     "url": "https://github.com/yeager/signal-lantern/releases/download/v0.1.0/signal-lantern-0.1.0-1.fc43.src.rpm"
   },
   {
-    "repo": "yeager/wifi-analyzer",
-    "tag": "v0.1.37",
-    "name": "wifi-analyzer-0.1.37-1.fc44.noarch.rpm",
-    "size": 343679,
-    "url": "https://github.com/yeager/wifi-analyzer/releases/download/v0.1.37/wifi-analyzer-0.1.37-1.fc44.noarch.rpm"
+    "repo": "yeager/snap-l10n",
+    "tag": "v0.2.13",
+    "name": "snap-l10n-0.2.13-1.noarch.rpm",
+    "size": 97433,
+    "url": "https://github.com/yeager/snap-l10n/releases/download/v0.2.13/snap-l10n-0.2.13-1.noarch.rpm",
+    "sha256": "9b3bd480701f2beb5ad105111881ce6df05e2dddd3a3901f4ffd87f633de049b"
   },
   {
-    "repo": "yeager/po-translate",
-    "tag": "v1.6.3",
-    "name": "po-translate-1.6.3-1.noarch.rpm",
-    "size": 25297,
-    "url": "https://github.com/yeager/po-translate/releases/download/v1.6.3/po-translate-1.6.3-1.noarch.rpm",
-    "sha256": "28ea6b9cc4d30d229b99b022ccd36c18974335dae8ea2f3c08d239f99bb4a60f"
-  },
-  {
-    "repo": "yeager/hardware",
-    "tag": "v0.2.2",
-    "name": "hardware-0.2.2-1.noarch.rpm",
-    "size": 300302,
-    "url": "https://github.com/yeager/hardware/releases/download/v0.2.2/hardware-0.2.2-1.noarch.rpm",
-    "sha256": "4c5e8911b3e6a146e0c442c3a36c88f02a087a6424c84d524a189d49218574b7"
-  },
-  {
-    "repo": "yeager/log-viewer",
-    "tag": "v0.1.5",
-    "name": "log-viewer-0.1.5-1.noarch.rpm",
-    "size": 17166,
-    "url": "https://github.com/yeager/log-viewer/releases/download/v0.1.5/log-viewer-0.1.5-1.noarch.rpm",
-    "sha256": "3bac43966432070f192a4ee7b0e4861b20244bae76f943cbf5c427f617a55233"
-  },
-  {
-    "repo": "yeager/pcap-viewer",
-    "tag": "v0.2.9",
-    "name": "packetlens-0.2.9-1.noarch.rpm",
-    "size": 59569,
-    "url": "https://github.com/yeager/pcap-viewer/releases/download/v0.2.9/packetlens-0.2.9-1.noarch.rpm",
-    "sha256": "1f96f70c5d30a7a519fa1c05b171f51e86f170272fcc1ee4eb46889f4c747ddb"
-  },
-  {
-    "repo": "yeager/rpm-repo",
-    "tag": "gnomojo-v1.0.12",
-    "name": "gnomojo-1.0.12-1.noarch.rpm",
-    "size": 16099748,
-    "url": "https://github.com/yeager/rpm-repo/releases/download/gnomojo-v1.0.12/gnomojo-1.0.12-1.noarch.rpm",
-    "sha256": "738561d4c8035a5daad30b680f4eb51791187033c6405197645482eb5d286758"
-  },
-  {
-    "repo": "yeager/sysinfo-gtk",
-    "tag": "v0.1.3",
-    "name": "sysinfo-gtk-0.1.3-1.noarch.rpm",
-    "size": 19873,
-    "url": "https://github.com/yeager/sysinfo-gtk/releases/download/v0.1.3/sysinfo-gtk-0.1.3-1.noarch.rpm",
-    "sha256": "2cfbe4a6fea1198159746aef5dcb66e67533d634c5e8fe9dca4d9438e6221dbe"
-  },
-  {
-    "repo": "yeager/ordverk",
-    "tag": "v0.6",
-    "name": "ordverk-0.6-1.fc44.src.rpm",
-    "size": 1359411,
-    "url": "https://github.com/yeager/ordverk/releases/download/v0.6/ordverk-0.6-1.fc44.src.rpm",
-    "sha256": "e780b5a4084275b36c5e939edc3fc50693e6a78935575ce675d169de55ccd651"
-  },
-  {
-    "repo": "yeager/obd2-viewer",
-    "tag": "v0.3.0",
-    "name": "obd2-viewer-0.3.0-1.noarch.rpm",
-    "size": 517789,
-    "url": "https://github.com/yeager/obd2-viewer/releases/download/v0.3.0/obd2-viewer-0.3.0-1.noarch.rpm"
-  },
-  {
-    "repo": "yeager/l10n-lint",
-    "tag": "v1.23.37",
-    "name": "l10n-lint-1.23.37-1.noarch.rpm",
-    "size": 268007,
-    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.37/l10n-lint-1.23.37-1.noarch.rpm",
-    "sha256": "87d25dec62100d64c3c6b5730392b76f74b160524ee2be6dca7cadadf8cdbefd"
+    "repo": "yeager/socialaberattelser",
+    "tag": "v0.1.8",
+    "name": "socialaberattelser-0.1.8-1.noarch.rpm",
+    "size": 27568,
+    "url": "https://github.com/yeager/socialaberattelser/releases/download/v0.1.8/socialaberattelser-0.1.8-1.noarch.rpm",
+    "sha256": "25fca88347f5ad7c956060b8332209524013f5ea98652d598a83da22bfb00465"
   },
   {
     "repo": "yeager/svlang",
@@ -178,14 +460,6 @@
     "sha256": "c84a9dba6b89b0e23120928c8d959aa2acf09fb97e45cd8460d43e32d5798eb7"
   },
   {
-    "repo": "yeager/hunspell-sv",
-    "tag": "v2026.12.17",
-    "name": "hunspell-sv-2026.12.17-1.noarch.rpm",
-    "size": 1264922,
-    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.17/hunspell-sv-2026.12.17-1.noarch.rpm",
-    "sha256": "ee98b37d71e7f027fcc5553dce1ca1d1024f714988a4a2079ba7c4b788f99dd4"
-  },
-  {
     "repo": "yeager/swedish-foss-terminology",
     "tag": "v1.1.4",
     "name": "swedish-foss-terminology-20261217-1.noarch.rpm",
@@ -202,19 +476,50 @@
     "sha256": "33193a5b236de466fd4b1726dacdd80d489a733ea21d456e048247718427899d"
   },
   {
-    "repo": "yeager/ordverk",
-    "tag": "v0.7.1",
-    "name": "ordverk-0.7.1-1.fc44.noarch.rpm",
-    "size": 1335651,
-    "url": "https://github.com/yeager/ordverk/releases/download/v0.7.1/ordverk-0.7.1-1.fc44.noarch.rpm",
-    "sha256": "068435e4abed97da08ec6ec4797da8831dc9fa8843705533b43268aec1257990"
+    "repo": "yeager/sysinfo-gtk",
+    "tag": "v0.1.3",
+    "name": "sysinfo-gtk-0.1.3-1.noarch.rpm",
+    "size": 19873,
+    "url": "https://github.com/yeager/sysinfo-gtk/releases/download/v0.1.3/sysinfo-gtk-0.1.3-1.noarch.rpm",
+    "sha256": "2cfbe4a6fea1198159746aef5dcb66e67533d634c5e8fe9dca4d9438e6221dbe"
   },
   {
-    "repo": "yeager/aspell-sv",
-    "tag": "v2026.12.17",
-    "name": "aspell-sv-2026.12.17-1.fc44.x86_64.rpm",
-    "size": 9042658,
-    "url": "https://github.com/yeager/aspell-sv/releases/download/v2026.12.17/aspell-sv-2026.12.17-1.fc44.x86_64.rpm",
-    "sha256": "d4dc29301ea300bcc0fa821c1e0bebfa8b6988c36f83256af5ba739ed45cacff"
+    "repo": "yeager/talrytmen",
+    "tag": "v0.1.1",
+    "name": "talrytmen-0.1.1-1.noarch.rpm",
+    "size": 14022,
+    "url": "https://github.com/yeager/talrytmen/releases/download/v0.1.1/talrytmen-0.1.1-1.noarch.rpm",
+    "sha256": "fe5d9272cc37f0ace84493f61a5a3fa59ab54440ddac011e502f681be75037ce"
+  },
+  {
+    "repo": "yeager/tm-manager",
+    "tag": "v0.2.13",
+    "name": "tm-manager-0.2.13-1.noarch.rpm",
+    "size": 62111,
+    "url": "https://github.com/yeager/tm-manager/releases/download/v0.2.13/tm-manager-0.2.13-1.noarch.rpm",
+    "sha256": "7301c199bd033b4e408ffbd8bc86962400f317db619742a432854203f7a3c908"
+  },
+  {
+    "repo": "yeager/tp-status",
+    "tag": "v0.2.1",
+    "name": "tp-status-0.2.1-1.noarch.rpm",
+    "size": 26988,
+    "url": "https://github.com/yeager/tp-status/releases/download/v0.2.1/tp-status-0.2.1-1.noarch.rpm",
+    "sha256": "d9c5ade2ec64ddedc6ae2c9d06475112055a84ae77e465e286ca1a94cfe516f8"
+  },
+  {
+    "repo": "yeager/wifi-analyzer",
+    "tag": "v0.1.37",
+    "name": "wifi-analyzer-0.1.37-1.fc44.noarch.rpm",
+    "size": 343679,
+    "url": "https://github.com/yeager/wifi-analyzer/releases/download/v0.1.37/wifi-analyzer-0.1.37-1.fc44.noarch.rpm"
+  },
+  {
+    "repo": "yeager/zigbee-manager",
+    "tag": "v0.1.5",
+    "name": "zigbee-manager-0.1.5-1.noarch.rpm",
+    "size": 22549,
+    "url": "https://github.com/yeager/zigbee-manager/releases/download/v0.1.5/zigbee-manager-0.1.5-1.noarch.rpm",
+    "sha256": "62966adf63e6ec02a87aae2dd5f508c38a05c14170812984743788df5c9819c3"
   }
 ]
