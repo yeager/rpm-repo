@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Import pinned RPM release assets and rebuild repository metadata."""
 import hashlib
+import rpm
 import json
 import re
 import subprocess
@@ -51,6 +52,8 @@ for asset in ASSETS:
             stream.write(chunk)
     if temp.stat().st_size != asset["size"]:
         raise ValueError(f"Size mismatch for {asset['repo']}:{name}")
+    if asset.get("sha256") and sha256(temp) != asset["sha256"]:
+        raise ValueError(f"Checksum mismatch: {name}")
     identity = header(temp, source=name.endswith(".src.rpm"))
     old_path = existing.get(identity)
     if old_path and old_path.name != name:
@@ -64,13 +67,27 @@ for asset in ASSETS:
     temp.replace(target)
     existing[identity] = target
 
-# Keep the previous large snapshot on GitHub Releases to fit the Pages limit.
-# Retire its mirror only once the replacement has been verified.
-for asset in ASSETS:
-    if asset["name"] == "swedish-tm-20261217-1.noarch.rpm":
-        if sha256(PACKAGES / asset["name"]) != asset["sha256"]:
-            raise ValueError("Swedish TM checksum mismatch")
-        (PACKAGES / "swedish-tm-20261215-1.noarch.rpm").unlink(missing_ok=True)
+# Compare epoch, version and release using the native RPM ordering.
+latest = {}
+for name, epoch, version, release, arch in existing:
+    key = name, arch
+    evr = epoch, version, release
+    if key not in latest or rpm.labelCompare(evr, latest[key]) > 0:
+        latest[key] = evr
+
+retired = set()
+for path in PACKAGES.glob("*.rpm"):
+    name, epoch, version, release, arch = header(path)
+    if rpm.labelCompare((epoch, version, release), latest[name, arch]) < 0:
+        print(f"Retiring {path.name}")
+        retired.add(path.name)
+        path.unlink()
+
+if retired:
+    remaining = [asset for asset in ASSETS if asset["name"] not in retired]
+    (ROOT / "maintenance/release-assets.json").write_text(
+        json.dumps(remaining, indent=2, ensure_ascii=False) + "\n"
+    )
 
 count = len(list(PACKAGES.glob("*.rpm")))
 readme = ROOT / "README.md"

@@ -62,21 +62,13 @@ sudo dnf install axels-spel
 ## Swedish language tools
 
 ```bash
-sudo dnf upgrade --refresh svlang
-sudo dnf install hunspell-sv swedish-tm swedish-foss-terminology po-translate
+sudo dnf install ordverk svlang hunspell-sv aspell-sv swedish-tm swedish-foss-terminology po-translate
 ```
 
-- `svlang-0.2.0-2.noarch.rpm` includes both lexicons and the corrected language checks.
-- `hunspell-sv-2026.12.05-1.noarch.rpm` provides the current reviewed Swedish Hunspell dictionaries.
-- `swedish-tm-20260918-1.noarch.rpm` installs the repaired PO/TMX data in `/usr/share/swedish-tm/`.
-- `swedish-foss-terminology-20260918-1.noarch.rpm` installs the corrected termbank and export script in `/usr/share/swedish-foss-terminology/`.
-- `po-translate-1.6.2-1.noarch.rpm` contains the current DeepL compatibility updates.
-
-All four packages are architecture independent and require Python 3.10 or later.
-The svlang launcher uses its private `/usr/share/svlang/` module directory so it
-works across supported Python versions. Optional Hunspell and polib support is
-expressed as recommended dependencies. Source revisions and SHA-256 checksums
-are recorded in `maintenance/swedish-tools-20260918.json` and inside each package.
+The mirror keeps the newest version of each package per architecture.
+Imports compare package metadata using native version ordering and remove
+superseded release pins. Upstream GitHub release assets are unaffected.
+See [the active release manifest](maintenance/release-assets.json) for pinned downloads.
 
 ### Building these snapshots
 
