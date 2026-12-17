@@ -508,5 +508,13 @@
     "size": 39560286,
     "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.37/swedish-tm-20261217-2.noarch.rpm",
     "sha256": "33193a5b236de466fd4b1726dacdd80d489a733ea21d456e048247718427899d"
+  },
+  {
+    "repo": "yeager/ordverk",
+    "tag": "v0.7.1",
+    "name": "ordverk-0.7.1-1.fc44.noarch.rpm",
+    "size": 1335651,
+    "url": "https://github.com/yeager/ordverk/releases/download/v0.7.1/ordverk-0.7.1-1.fc44.noarch.rpm",
+    "sha256": "068435e4abed97da08ec6ec4797da8831dc9fa8843705533b43268aec1257990"
   }
 ]
