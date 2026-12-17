@@ -2,7 +2,7 @@
 
 RPM packages for Linux tools and apps, published via GitHub Pages.
 
-The repository currently contains **318 RPM packages**, including:
+The repository currently contains **323 RPM packages**, including:
 - ANPR Viewer
 - PaintBrush
 - Signal Lantern
