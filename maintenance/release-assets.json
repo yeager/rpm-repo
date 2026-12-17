@@ -516,5 +516,13 @@
     "size": 1335651,
     "url": "https://github.com/yeager/ordverk/releases/download/v0.7.1/ordverk-0.7.1-1.fc44.noarch.rpm",
     "sha256": "068435e4abed97da08ec6ec4797da8831dc9fa8843705533b43268aec1257990"
+  },
+  {
+    "repo": "yeager/aspell-sv",
+    "tag": "v2026.12.17",
+    "name": "aspell-sv-2026.12.17-1.fc44.x86_64.rpm",
+    "size": 9042658,
+    "url": "https://github.com/yeager/aspell-sv/releases/download/v2026.12.17/aspell-sv-2026.12.17-1.fc44.x86_64.rpm",
+    "sha256": "d4dc29301ea300bcc0fa821c1e0bebfa8b6988c36f83256af5ba739ed45cacff"
   }
 ]
