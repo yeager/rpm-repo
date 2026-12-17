@@ -64,6 +64,14 @@ for asset in ASSETS:
     temp.replace(target)
     existing[identity] = target
 
+# Keep the previous large snapshot on GitHub Releases to fit the Pages limit.
+# Retire its mirror only once the replacement has been verified.
+for asset in ASSETS:
+    if asset["name"] == "swedish-tm-20261217-1.noarch.rpm":
+        if sha256(PACKAGES / asset["name"]) != asset["sha256"]:
+            raise ValueError("Swedish TM checksum mismatch")
+        (PACKAGES / "swedish-tm-20261215-1.noarch.rpm").unlink(missing_ok=True)
+
 count = len(list(PACKAGES.glob("*.rpm")))
 readme = ROOT / "README.md"
 content = readme.read_text()

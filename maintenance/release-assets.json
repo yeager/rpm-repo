@@ -454,11 +454,51 @@
     "sha256": "87d25dec62100d64c3c6b5730392b76f74b160524ee2be6dca7cadadf8cdbefd"
   },
   {
+    "repo": "yeager/ordverk",
+    "tag": "v0.7",
+    "name": "ordverk-0.7-1.fc44.noarch.rpm",
+    "size": 1341016,
+    "url": "https://github.com/yeager/ordverk/releases/download/v0.7/ordverk-0.7-1.fc44.noarch.rpm",
+    "sha256": "0dd5f13468b3d64af80d89753777b9d9d0bb5c32379011813786f3aa3ebce87c"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.6",
+    "name": "python3-fluent-syntax-0.19.0-1.fc44.noarch.rpm",
+    "size": 56641,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/python3-fluent-syntax-0.19.0-1.fc44.noarch.rpm",
+    "sha256": "a87af1034e1a8a42626ef630db15dc0ad8c3ec2f3d9db14fd49ba164aebaa5f4"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.6",
+    "name": "svlang-0.3.6-3.fc44.noarch.rpm",
+    "size": 1112252,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/svlang-0.3.6-3.fc44.noarch.rpm",
+    "sha256": "c84a9dba6b89b0e23120928c8d959aa2acf09fb97e45cd8460d43e32d5798eb7"
+  },
+  {
+    "repo": "yeager/hunspell-sv",
+    "tag": "v2026.12.17",
+    "name": "hunspell-sv-2026.12.17-1.noarch.rpm",
+    "size": 1264922,
+    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.17/hunspell-sv-2026.12.17-1.noarch.rpm",
+    "sha256": "ee98b37d71e7f027fcc5553dce1ca1d1024f714988a4a2079ba7c4b788f99dd4"
+  },
+  {
     "repo": "yeager/swedish-tm",
-    "tag": "v1.1.35",
-    "name": "swedish-tm-20261215-1.noarch.rpm",
-    "size": 77286291,
-    "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.35/swedish-tm-20261215-1.noarch.rpm",
-    "sha256": "7a901fcd42f966ebd3e41958d0d10b1b6045947e528b5a58767e96e39c9b47f2"
+    "tag": "v1.1.36",
+    "name": "swedish-tm-20261217-1.noarch.rpm",
+    "size": 48681470,
+    "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.36/swedish-tm-20261217-1.noarch.rpm",
+    "sha256": "e586df1a1acf99f4c397489af49f2a55cb764c0a3f0d5028ccabb1f79839b3ae"
+  },
+  {
+    "repo": "yeager/swedish-foss-terminology",
+    "tag": "v1.1.4",
+    "name": "swedish-foss-terminology-20261217-1.noarch.rpm",
+    "size": 28825571,
+    "url": "https://github.com/yeager/swedish-foss-terminology/releases/download/v1.1.4/swedish-foss-terminology-20261217-1.noarch.rpm",
+    "sha256": "98921f4aa644792674a753ba550271bb99daa39269986dce633065b91d72272b"
   }
 ]
