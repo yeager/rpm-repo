@@ -500,5 +500,13 @@
     "size": 28825571,
     "url": "https://github.com/yeager/swedish-foss-terminology/releases/download/v1.1.4/swedish-foss-terminology-20261217-1.noarch.rpm",
     "sha256": "98921f4aa644792674a753ba550271bb99daa39269986dce633065b91d72272b"
+  },
+  {
+    "repo": "yeager/swedish-tm",
+    "tag": "v1.1.37",
+    "name": "swedish-tm-20261217-2.noarch.rpm",
+    "size": 39560286,
+    "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.37/swedish-tm-20261217-2.noarch.rpm",
+    "sha256": "33193a5b236de466fd4b1726dacdd80d489a733ea21d456e048247718427899d"
   }
 ]
