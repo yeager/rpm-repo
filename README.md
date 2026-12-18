@@ -118,7 +118,7 @@ Package mirror links point to the packaged file when no public source repository
 | `asterics-board-editor` | `0.1.0-2.fc43` | `noarch` | AsTeRICS board editor | [yeager/asterics-board-editor](https://github.com/yeager/asterics-board-editor) |
 | `asterisk-prompt-sv-anton` | `0.1.0-1` | `noarch` | Swedish Asterisk and FreePBX prompts | [yeager/asterisk-prompts-sv](https://github.com/yeager/asterisk-prompts-sv) |
 | `autismappar` | `0.3.0-1.fc43` | `noarch` | Autism Apps - Communication and Learning Tools | [yeager/autismapps](https://github.com/yeager/autismapps) |
-| `axels-spel` | `0.1.0-0.1.preview` | `x86_64` | Explore a friendly Swedish waterfront neighbourhood | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/axels-spel-0.1.0-0.1.preview.x86_64.rpm) |
+| `axels-spel` | `0.1.0-0.1.preview` | `x86_64` | Explore a friendly Swedish waterfront neighbourhood | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
 | `beloningskartan` | `0.1.8-1` | `noarch` | Visual reward system with stars and goals | [yeager/beloningskartan](https://github.com/yeager/beloningskartan) |
 | `berattarverkstan` | `0.1.1-1` | `noarch` | Narrative building and story sequencing for language therapy | [yeager/berattarverkstan](https://github.com/yeager/berattarverkstan) |
 | `bildordbok` | `0.3.6-2.fc43` | `noarch` | Bilingual picture dictionary with TTS for children | [yeager/bildordbok](https://github.com/yeager/bildordbok) |
