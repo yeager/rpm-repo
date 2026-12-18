@@ -37,14 +37,6 @@ sudo dnf install wifi-analyzer
 sudo dnf install gnomojo
 ```
 
-## Install Axels spel
-
-The x86_64 preview requires glibc 2.44.
-
-```bash
-sudo dnf install axels-spel
-```
-
 ## Notes
 
 - Repository URL: <https://yeager.github.io/rpm-repo>
@@ -107,7 +99,7 @@ sudo dnf install obd2-viewer
 
 <!-- package-list:start -->
 
-**184 package entries** from the DNF index. Updated automatically on each import.
+**171 package entries** from the DNF index. Updated automatically on each import.
 
 Package mirror links point to the packaged file when no public source repository is known.
 
@@ -118,7 +110,6 @@ Package mirror links point to the packaged file when no public source repository
 | `asterics-board-editor` | `0.1.0-2.fc43` | `noarch` | AsTeRICS board editor | [yeager/asterics-board-editor](https://github.com/yeager/asterics-board-editor) |
 | `asterisk-prompt-sv-anton` | `0.1.0-1` | `noarch` | Swedish Asterisk and FreePBX prompts | [yeager/asterisk-prompts-sv](https://github.com/yeager/asterisk-prompts-sv) |
 | `autismappar` | `0.3.0-1.fc43` | `noarch` | Autism Apps - Communication and Learning Tools | [yeager/autismapps](https://github.com/yeager/autismapps) |
-| `axels-spel` | `0.1.0-0.1.preview` | `x86_64` | Explore a friendly Swedish waterfront neighbourhood | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
 | `beloningskartan` | `0.1.8-1` | `noarch` | Visual reward system with stars and goals | [yeager/beloningskartan](https://github.com/yeager/beloningskartan) |
 | `berattarverkstan` | `0.1.1-1` | `noarch` | Narrative building and story sequencing for language therapy | [yeager/berattarverkstan](https://github.com/yeager/berattarverkstan) |
 | `bildordbok` | `0.3.6-2.fc43` | `noarch` | Bilingual picture dictionary with TTS for children | [yeager/bildordbok](https://github.com/yeager/bildordbok) |
@@ -128,7 +119,6 @@ Package mirror links point to the packaged file when no public source repository
 | `bokstavsresan` | `0.1.0-2.fc43` | `noarch` | Phonetics and letter learning game | [yeager/bokstavsresan](https://github.com/yeager/bokstavsresan) |
 | `breathingbuddy` | `0.1.0-1` | `noarch` | Guided breathing exercises with animated cues | [yeager/BreathingBuddy](https://github.com/yeager/BreathingBuddy) |
 | `breathingbuddy` | `0.2.0-1` | `x86_64` | Guided breathing exercises with animated cues | [yeager/BreathingBuddy](https://github.com/yeager/BreathingBuddy) |
-| `build-pkg` | `1.0.0-1.fc43` | `noarch` | Build DEB and RPM packages for Python projects | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/build-pkg-1.0.0-1.fc43.noarch.rpm) |
 | `cert-watch` | `0.1.4-2.fc43` | `noarch` | Monitor TLS certificate expiration dates | [yeager/cert-watch](https://github.com/yeager/cert-watch) |
 | `cldr-viewer` | `0.1.10-1` | `noarch` | GTK4/Adwaita app to visualize Unicode CLDR locale data completeness | [yeager/cldr-viewer](https://github.com/yeager/cldr-viewer) |
 | `clipkeeper` | `0.2.1-1.fc43` | `noarch` | GTK4 clipboard manager for Linux | [yeager/clipkeeper](https://github.com/yeager/clipkeeper) |
@@ -142,7 +132,6 @@ Package mirror links point to the packaged file when no public source repository
 | `ddtp-translate` | `0.8.0-1` | `noarch` | Translate Debian package descriptions via DDTP | [yeager/ddtp-translate](https://github.com/yeager/ddtp-translate) |
 | `debconf-translator` | `0.4.2-1` | `noarch` | GTK4/Adwaita tool for managing Debconf template translations | [yeager/debconf-translator](https://github.com/yeager/debconf-translator) |
 | `desktop-editor` | `0.2.10-1` | `noarch` | Visual editor for .desktop files with preview, validation, and translation management | [yeager/desktop-editor](https://github.com/yeager/desktop-editor) |
-| `diff-review` | `1.0.0-1.fc43` | `noarch` | Compare translation changes side by side | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/diff-review-1.0.0-1.fc43.noarch.rpm) |
 | `easybank` | `0.1.0-1` | `noarch` | Visual budgeting with pictograms | [yeager/EasyBank](https://github.com/yeager/EasyBank) |
 | `easybank` | `0.2.0-1` | `x86_64` | Visual budgeting with pictograms | [yeager/EasyBank](https://github.com/yeager/EasyBank) |
 | `efterharmaren` | `0.1.1-1` | `noarch` | Speech imitation and motor planning exercises for dyspraxia | [yeager/efterharmaren](https://github.com/yeager/efterharmaren) |
@@ -165,7 +154,7 @@ Package mirror links point to the packaged file when no public source repository
 | `github-l10n` | `0.2.7-2.fc43` | `noarch` | Scan popular GitHub repos for missing translations | [yeager/github-l10n](https://github.com/yeager/github-l10n) |
 | `gnome-l10n` | `0.2.4-2.fc43` | `noarch` | GTK4/Adwaita translation statistics viewer for GNOME | [yeager/gnome-l10n](https://github.com/yeager/gnome-l10n) |
 | `gnome-shell-extension-system-monitor` | `1.0.5-1` | `noarch` | CPU, memory, and network monitor for GNOME Shell | [yeager/system-monitor-extension](https://github.com/yeager/system-monitor-extension) |
-| `gnomojo` | `1.0.12-1` | `noarch` | Playful GTK camera studio for GNOME | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/gnomojo-1.0.12-1.noarch.rpm) |
+| `gnomojo` | `1.0.12-1` | `noarch` | GNOME camera studio with live effects, scene backgrounds and virtual camera output | [yeager/gnomojo](https://github.com/yeager/gnomojo) |
 | `grammarbuddy` | `0.1.0-1` | `noarch` | Practice Swedish grammar with explained corrections | [yeager/GrammarBuddy](https://github.com/yeager/GrammarBuddy) |
 | `grammarbuddy` | `0.2.0-1` | `x86_64` | Practice Swedish grammar with explained corrections | [yeager/GrammarBuddy](https://github.com/yeager/GrammarBuddy) |
 | `ha-l10n` | `0.2.4-2.fc43` | `noarch` | Home Assistant translation status dashboard | [yeager/ha-l10n](https://github.com/yeager/ha-l10n) |
@@ -180,11 +169,9 @@ Package mirror links point to the packaged file when no public source repository
 | `kladvaljaren` | `0.1.0-2.fc43` | `noarch` | Choose clothes by weather for children | [yeager/kladvaljaren](https://github.com/yeager/kladvaljaren) |
 | `klocklararen` | `0.1.0-2.fc43` | `noarch` | Learn to read the clock for children with IF | [yeager/klocklararen](https://github.com/yeager/klocklararen) |
 | `l10n-conv` | `1.0.9-2.fc43` | `noarch` | Convert, validate and compile localization files | [yeager/l10n-conv](https://github.com/yeager/l10n-conv) |
-| `l10n-dashboard` | `1.0.0-1.fc43` | `noarch` | Track translation progress across Weblate, Transifex and Crowdin | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/l10n-dashboard-1.0.0-1.fc43.noarch.rpm) |
 | `l10n-glossary` | `0.2.11-1` | `noarch` | Glossary editor for localization — manage term lists, flag inconsistencies | [yeager/l10n-glossary](https://github.com/yeager/l10n-glossary) |
 | `l10n-lint` | `1.23.37-1` | `noarch` | Swedish localization l10n-lint | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
 | `l10n-preview` | `0.2.8-1` | `noarch` | Preview PO/TS translations in simulated UI elements | [yeager/l10n-preview](https://github.com/yeager/l10n-preview) |
-| `l10n-translate` | `1.0.0-1.fc43` | `noarch` | Translate PO and Qt TS files | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/l10n-translate-1.0.0-1.fc43.noarch.rpm) |
 | `langpack-inspector` | `0.2.10-1` | `noarch` | GTK4/Adwaita app to inspect Ubuntu language packs and find missing translations | [yeager/langpack-inspector](https://github.com/yeager/langpack-inspector) |
 | `levande-screensaver` | `0.1.0-1` | `noarch` | Animated screensavers for GNOME | [yeager/levande-screensaver](https://github.com/yeager/levande-screensaver) |
 | `lexiscan` | `0.1.0-1` | `noarch` | Look up words from other applications | [yeager/LexiScan](https://github.com/yeager/LexiScan) |
@@ -232,7 +219,6 @@ Package mirror links point to the packaged file when no public source repository
 | `po-translate` | `1.6.3-1` | `noarch` | Batch translate PO and TS localization files | [yeager/po-translate](https://github.com/yeager/po-translate) |
 | `process-explorer` | `0.1.5-1` | `noarch` | GTK4 process explorer - htop in a GUI | [yeager/process-explorer](https://github.com/yeager/process-explorer) |
 | `project-eon` | `0.1.7-1` | `x86_64` | SDL3 re-implementation project for Millennium 2.2 and Deuteros | [yeager/project-eon](https://github.com/yeager/project-eon) |
-| `project-status` | `1.0.0-1.fc43` | `noarch` | Summarize active projects, blockers and deadlines | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/project-status-1.0.0-1.fc43.noarch.rpm) |
 | `pronounceit` | `0.1.0-1` | `noarch` | Practice pronunciation with visual feedback | [yeager/PronounceIt](https://github.com/yeager/PronounceIt) |
 | `pronounceit` | `0.2.0-1` | `x86_64` | Practice pronunciation with visual feedback | [yeager/PronounceIt](https://github.com/yeager/PronounceIt) |
 | `python-l10n-lint` | `1.21.4-1.fc44` | `src` | Python source package for translation checks | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
@@ -240,12 +226,10 @@ Package mirror links point to the packaged file when no public source repository
 | `python3-fluent-syntax` | `0.19.0-1.fc44` | `noarch` | Parser for Mozilla Fluent translations in Python 3 | [projectfluent/python-fluent](https://github.com/projectfluent/python-fluent) |
 | `python3-l10n-lint` | `1.21.4-1.fc44` | `noarch` | Python library for checking translation files | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
 | `python3-svlang` | `0.2.2-1.fc44` | `noarch` | Python library for Swedish language checks | [yeager/svlang](https://github.com/yeager/svlang) |
-| `quality-score` | `1.0.0-1.fc43` | `noarch` | Assess translation file quality | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/quality-score-1.0.0-1.fc43.noarch.rpm) |
 | `raknestod` | `0.1.0-2.fc43` | `noarch` | Visual math for children with IF | [yeager/raknestod](https://github.com/yeager/raknestod) |
 | `readaloud` | `0.1.0-1` | `noarch` | Scan printed text and hear it read aloud | [yeager/ReadAloud](https://github.com/yeager/ReadAloud) |
 | `readaloud` | `0.2.0-1` | `x86_64` | Scan printed text and hear it read aloud | [yeager/ReadAloud](https://github.com/yeager/ReadAloud) |
 | `regex-tester` | `0.1.5-1` | `noarch` | Visual regex tester with GTK4/Adwaita | [yeager/regex-tester](https://github.com/yeager/regex-tester) |
-| `release-notes` | `1.0.0-1.fc43` | `noarch` | Generate release notes from Git history and translation progress | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/release-notes-1.0.0-1.fc43.noarch.rpm) |
 | `rhvoice-language-swedish` | `0.1.0-1.fc43` | `noarch` | Swedish language module for RHVoice | [yeager/rhvoice-swedish](https://github.com/yeager/rhvoice-swedish) |
 | `rightsguide` | `0.1.0-1` | `noarch` | Guide to Swedish disability support and personal assistance | [yeager/RightsGuide](https://github.com/yeager/RightsGuide) |
 | `rightsguide` | `0.2.0-1` | `x86_64` | Guide to Swedish disability support and personal assistance | [yeager/RightsGuide](https://github.com/yeager/RightsGuide) |
@@ -265,7 +249,6 @@ Package mirror links point to the packaged file when no public source repository
 | `simplemail` | `0.2.0-1` | `x86_64` | Email client with pictograms and text-to-speech | [yeager/SimpleMail](https://github.com/yeager/SimpleMail) |
 | `skoldagen` | `1.0.0-2.fc43` | `noarch` | School day planner for children | [yeager/skoldagen](https://github.com/yeager/skoldagen) |
 | `sleepcoach` | `0.2.0-1` | `x86_64` | Visual bedtime routines and sleep log | [yeager/sleepcoach](https://github.com/yeager/sleepcoach) |
-| `smart-commit` | `1.0.0-1.fc43` | `noarch` | Generate commit messages from Git changes | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/smart-commit-1.0.0-1.fc43.noarch.rpm) |
 | `snap-l10n` | `0.2.13-1` | `noarch` | View snap package translation status | [yeager/snap-l10n](https://github.com/yeager/snap-l10n) |
 | `socialaberattelser` | `0.1.8-1` | `noarch` | Create and view social stories with images for autism | [yeager/socialaberattelser](https://github.com/yeager/socialaberattelser) |
 | `stegvisaren` | `0.1.0-2.fc43` | `noarch` | Break down tasks into visual steps for children with ADHD/autism | [yeager/stegvisaren](https://github.com/yeager/stegvisaren) |
@@ -278,7 +261,6 @@ Package mirror links point to the packaged file when no public source repository
 | `talrytmen` | `0.1.1-1` | `noarch` | Speech rhythm and prosody training for verbal dyspraxia | [yeager/talrytmen](https://github.com/yeager/talrytmen) |
 | `taskbreaker` | `0.1.0-1` | `noarch` | Break tasks into small steps | [yeager/TaskBreaker](https://github.com/yeager/TaskBreaker) |
 | `taskbreaker` | `0.2.0-1` | `x86_64` | Break tasks into small steps | [yeager/TaskBreaker](https://github.com/yeager/TaskBreaker) |
-| `terminology-db` | `1.0.0-1.fc43` | `noarch` | Search translation terms, context and usage examples | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/terminology-db-1.0.0-1.fc43.noarch.rpm) |
 | `tidskollen` | `0.2.5-2.fc43` | `noarch` | Visual Time Timer for classrooms and children with autism | [yeager/tidskollen](https://github.com/yeager/tidskollen) |
 | `tm-manager` | `0.2.13-1` | `noarch` | Manage local Translation Memory files (TMX) | [yeager/tm-manager](https://github.com/yeager/tm-manager) |
 | `tp-lint` | `1.8.4-2.fc43` | `noarch` | Translation project linter | [yeager/tp-lint](https://github.com/yeager/tp-lint) |
@@ -286,12 +268,9 @@ Package mirror links point to the packaged file when no public source repository
 | `transitbuddy` | `0.1.0-1` | `noarch` | Plan public transport trips with step-by-step guidance | [yeager/TransitBuddy](https://github.com/yeager/TransitBuddy) |
 | `transitbuddy` | `0.2.0-1` | `x86_64` | Plan public transport trips with step-by-step guidance | [yeager/TransitBuddy](https://github.com/yeager/TransitBuddy) |
 | `tts-tester` | `0.2.4-2.fc43` | `noarch` | Text-to-speech engine comparison tool | [yeager/tts-tester](https://github.com/yeager/tts-tester) |
-| `tx-sync` | `1.0.0-1.fc43` | `noarch` | Synchronize translation templates with Transifex and Weblate | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/tx-sync-1.0.0-1.fc43.noarch.rpm) |
 | `ubuntu-cloud-sync` | `0.4.2-1` | `noarch` | GTK cloud sync with GNOME Files integration | [yeager/gnome-cloud-sync](https://github.com/yeager/gnome-cloud-sync) |
 | `ubuntu-l10n` | `0.3.6-2.fc43` | `noarch` | Ubuntu/Launchpad translation statistics viewer | [yeager/ubuntu-l10n](https://github.com/yeager/ubuntu-l10n) |
 | `valjaren` | `0.1.0-2.fc43` | `noarch` | Visual decision helper for children with autism/NPF | [yeager/valjaren](https://github.com/yeager/valjaren) |
-| `verify-agent` | `1.0.0-1.fc43` | `noarch` | Compare reported agent work with actual changes | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/verify-agent-1.0.0-1.fc43.noarch.rpm) |
-| `voice-monitor` | `1.0.0-1.fc43` | `noarch` | Monitor voice model training and export ONNX models | [Package mirror](https://github.com/yeager/rpm-repo/blob/main/packages/voice-monitor-1.0.0-1.fc43.noarch.rpm) |
 | `vsdview` | `0.6.0-1.fc43` | `noarch` | Read-only viewer for Microsoft Visio files | [yeager/vsdview](https://github.com/yeager/vsdview) |
 | `waittimer` | `0.1.0-1` | `noarch` | Visual countdown timer for waiting | [yeager/WaitTimer](https://github.com/yeager/WaitTimer) |
 | `waittimer` | `0.2.0-1` | `x86_64` | Visual countdown timer for waiting | [yeager/WaitTimer](https://github.com/yeager/WaitTimer) |

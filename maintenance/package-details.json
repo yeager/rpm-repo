@@ -5,18 +5,12 @@
   "autismappar": {
     "repository": "yeager/autismapps"
   },
-  "axels-spel": {
-    "repository": "yeager/harbortownrollabout"
-  },
   "bildquiz": {
     "description": "Picture quiz for matching images and words"
   },
   "breathingbuddy": {
     "description": "Guided breathing exercises with animated cues",
     "repository": "yeager/BreathingBuddy"
-  },
-  "build-pkg": {
-    "description": "Build DEB and RPM packages for Python projects"
   },
   "cert-watch": {
     "description": "Monitor TLS certificate expiration dates"
@@ -28,9 +22,6 @@
   "communityboard": {
     "description": "Local community noticeboard",
     "repository": "yeager/CommunityBoard"
-  },
-  "diff-review": {
-    "description": "Compare translation changes side by side"
   },
   "easybank": {
     "description": "Visual budgeting with pictograms",
@@ -53,6 +44,10 @@
   "gnome-shell-extension-system-monitor": {
     "repository": "yeager/system-monitor-extension"
   },
+  "gnomojo": {
+    "description": "GNOME camera studio with live effects, scene backgrounds and virtual camera output",
+    "repository": "yeager/gnomojo"
+  },
   "grammarbuddy": {
     "description": "Practice Swedish grammar with explained corrections",
     "repository": "yeager/GrammarBuddy"
@@ -73,14 +68,8 @@
   "l10n-conv": {
     "description": "Convert, validate and compile localization files"
   },
-  "l10n-dashboard": {
-    "description": "Track translation progress across Weblate, Transifex and Crowdin"
-  },
   "l10n-lint": {
     "repository": "yeager/l10n-lint"
-  },
-  "l10n-translate": {
-    "description": "Translate PO and Qt TS files"
   },
   "lexiscan": {
     "description": "Look up words from other applications",
@@ -108,9 +97,6 @@
     "description": "Track daily moods with pictograms",
     "repository": "yeager/MoodTracker"
   },
-  "project-status": {
-    "description": "Summarize active projects, blockers and deadlines"
-  },
   "pronounceit": {
     "description": "Practice pronunciation with visual feedback",
     "repository": "yeager/PronounceIt"
@@ -127,15 +113,9 @@
   "python3-svlang": {
     "description": "Python library for Swedish language checks"
   },
-  "quality-score": {
-    "description": "Assess translation file quality"
-  },
   "readaloud": {
     "description": "Scan printed text and hear it read aloud",
     "repository": "yeager/ReadAloud"
-  },
-  "release-notes": {
-    "description": "Generate release notes from Git history and translation progress"
   },
   "rightsguide": {
     "description": "Guide to Swedish disability support and personal assistance",
@@ -160,9 +140,6 @@
   "sleepcoach": {
     "description": "Visual bedtime routines and sleep log"
   },
-  "smart-commit": {
-    "description": "Generate commit messages from Git changes"
-  },
   "storymaker": {
     "description": "Create interactive stories with pictograms",
     "repository": "yeager/StoryMaker"
@@ -180,24 +157,12 @@
     "description": "Break tasks into small steps",
     "repository": "yeager/TaskBreaker"
   },
-  "terminology-db": {
-    "description": "Search translation terms, context and usage examples"
-  },
   "transitbuddy": {
     "description": "Plan public transport trips with step-by-step guidance",
     "repository": "yeager/TransitBuddy"
   },
-  "tx-sync": {
-    "description": "Synchronize translation templates with Transifex and Weblate"
-  },
   "ubuntu-cloud-sync": {
     "repository": "yeager/gnome-cloud-sync"
-  },
-  "verify-agent": {
-    "description": "Compare reported agent work with actual changes"
-  },
-  "voice-monitor": {
-    "description": "Monitor voice model training and export ONNX models"
   },
   "waittimer": {
     "description": "Visual countdown timer for waiting",
