@@ -126,17 +126,19 @@
   },
   {
     "repo": "yeager/firestaff",
-    "tag": "v3.0.426",
-    "name": "firestaff-3.0.426.aarch64.rpm",
-    "size": 67127070,
-    "url": "https://github.com/yeager/firestaff/releases/download/v3.0.426/firestaff-3.0.426.aarch64.rpm"
+    "tag": "v3.0.600",
+    "name": "firestaff-3.0.600.aarch64.rpm",
+    "size": 69733919,
+    "url": "https://github.com/yeager/firestaff/releases/download/v3.0.600/firestaff-3.0.600.aarch64.rpm",
+    "sha256": "7cd325bd19acdbb5c5384d571ce48fbaf9e524b09e276f235bebd542945bc73a"
   },
   {
     "repo": "yeager/firestaff",
-    "tag": "v3.0.426",
-    "name": "firestaff-3.0.426.x86_64.rpm",
-    "size": 69209932,
-    "url": "https://github.com/yeager/firestaff/releases/download/v3.0.426/firestaff-3.0.426.x86_64.rpm"
+    "tag": "v3.0.600",
+    "name": "firestaff-3.0.600.x86_64.rpm",
+    "size": 71712080,
+    "url": "https://github.com/yeager/firestaff/releases/download/v3.0.600/firestaff-3.0.600.x86_64.rpm",
+    "sha256": "af954b2dc7a16e53e2e4980ac02a13443d49b7da7f6bb04edfb19b160ae6ecd1"
   },
   {
     "repo": "yeager/firewall-manager",
