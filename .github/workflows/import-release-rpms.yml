@@ -41,6 +41,8 @@ jobs:
           IFS=$'\t' read -r file digest base <<< "$mirror"
           python3 scripts/index-harbortown-rpm.py "$scratch/$file" "$base"
       - name: Validate repository
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python3 scripts/validate-repo.py
       - name: Update the README package list from the final index
         run: python3 scripts/update-readme.py

@@ -3,6 +3,7 @@
 import gzip
 import json
 import hashlib
+import os
 from pathlib import Path
 import subprocess
 import urllib.request
@@ -43,7 +44,10 @@ for package in packages:
         assert tag.startswith('harbortownrollabout-v') and '/' not in tag, tag
         assert package.findtext('p:name', namespaces=NS) == 'harbortown'
         api = f'https://api.github.com/repos/yeager/rpm-repo/releases/tags/{tag}'
-        request = urllib.request.Request(api, headers={'User-Agent': 'yeager-rpm-repo-validator'})
+        headers = {'User-Agent': 'yeager-rpm-repo-validator'}
+        if token := os.environ.get('GH_TOKEN'):
+            headers['Authorization'] = f'Bearer {token}'
+        request = urllib.request.Request(api, headers=headers)
         with urllib.request.urlopen(request, timeout=30) as response:
             assets = json.load(response)['assets']
         asset = next(item for item in assets if item['browser_download_url'] == base + name)
