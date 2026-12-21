@@ -158,7 +158,7 @@ Package mirror links point to the packaged file when no public source repository
 | `grammarbuddy` | `0.1.0-1` | `noarch` | Practice Swedish grammar with explained corrections | [yeager/GrammarBuddy](https://github.com/yeager/GrammarBuddy) |
 | `grammarbuddy` | `0.2.0-1` | `x86_64` | Practice Swedish grammar with explained corrections | [yeager/GrammarBuddy](https://github.com/yeager/GrammarBuddy) |
 | `ha-l10n` | `0.2.4-2.fc43` | `noarch` | Home Assistant translation status dashboard | [yeager/ha-l10n](https://github.com/yeager/ha-l10n) |
-| `harbortown` | `0.3.7-1` | `x86_64` | Harbor Town Rollabout family driving and exploration game | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
+| `harbortown` | `0.3.8-1` | `x86_64` | Harbor Town Rollabout family driving and exploration game | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
 | `hardware` | `0.2.2-1` | `noarch` | GNOME app for hardware and driver inventory | [yeager/hardware](https://github.com/yeager/hardware) |
 | `homehelper` | `0.1.0-1` | `noarch` | Visual instructions for household tasks | [yeager/HomeHelper](https://github.com/yeager/HomeHelper) |
 | `homehelper` | `0.2.0-1` | `x86_64` | Visual instructions for household tasks | [yeager/HomeHelper](https://github.com/yeager/HomeHelper) |
