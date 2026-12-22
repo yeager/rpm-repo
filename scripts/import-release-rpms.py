@@ -6,7 +6,10 @@ import json
 import re
 import subprocess
 import urllib.request
+import runpy
 from pathlib import Path
+
+target_release = runpy.run_path(str(Path(__file__).with_name("fedora-repos.py")))["target_release"]
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = json.loads((ROOT / "maintenance/release-assets.json").read_text())
@@ -70,7 +73,7 @@ for asset in ASSETS:
 # Compare epoch, version and release using the native RPM ordering.
 latest = {}
 for name, epoch, version, release, arch in existing:
-    key = name, arch
+    key = name, arch, target_release(name, release)
     evr = epoch, version, release
     if key not in latest or rpm.labelCompare(evr, latest[key]) > 0:
         latest[key] = evr
@@ -78,7 +81,7 @@ for name, epoch, version, release, arch in existing:
 retired = set()
 for path in PACKAGES.glob("*.rpm"):
     name, epoch, version, release, arch = header(path)
-    if rpm.labelCompare((epoch, version, release), latest[name, arch]) < 0:
+    if rpm.labelCompare((epoch, version, release), latest[name, arch, target_release(name, release)]) < 0:
         print(f"Retiring {path.name}")
         retired.add(path.name)
         path.unlink()
@@ -90,5 +93,7 @@ if retired:
     )
 
 count = len(list(PACKAGES.glob("*.rpm")))
-subprocess.run(["createrepo_c", "--update", "--general-compress-type", "gz", str(ROOT)], check=True)
+subprocess.run(["createrepo_c", "--update", "--excludes", "fedora/*", "--excludes", "packages/svlang-*", "--excludes", "packages/python3-fluent-syntax-*", "--general-compress-type", "gz", str(ROOT)], check=True)
 print(f"Indexed {count} RPMs")
+
+subprocess.run(["python3", str(ROOT / "scripts/fedora-repos.py")], check=True)

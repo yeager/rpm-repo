@@ -1,5 +1,13 @@
 [yeager]
-name=Yeager's Translation Tools
+name=Yeager's Translation Tools - common packages
 baseurl=https://yeager.github.io/rpm-repo
 enabled=1
 gpgcheck=0
+excludepkgs=svlang python3-fluent-syntax
+
+[yeager-fedora]
+name=Yeager's Translation Tools - Fedora $releasever
+baseurl=https://yeager.github.io/rpm-repo/fedora/$releasever
+enabled=1
+gpgcheck=0
+includepkgs=svlang python3-fluent-syntax

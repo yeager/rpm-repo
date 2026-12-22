@@ -11,6 +11,35 @@ sudo dnf config-manager addrepo --from-repofile=https://yeager.github.io/rpm-rep
 sudo dnf makecache
 ```
 
+## Fedora-specific Python packages
+
+`yeager.repo` uses `fedora/$releasever` for svlang and python3-fluent-syntax.
+Separate RPMs are built with the default Python in Fedora 44, 45 and 46;
+`noarch` does not mean that a Python RPM is independent of its Python ABI.
+Other packages continue to use the common repository. The common stanza excludes
+these two Python packages, so DNF cannot select a build for a different Fedora.
+
+Existing users must replace their old repository configuration once:
+
+```bash
+sudo curl --fail --location https://yeager.github.io/rpm-repo/yeager.repo --output /etc/yum.repos.d/yeager.repo
+sudo dnf clean metadata
+sudo dnf upgrade --refresh svlang
+```
+
+The svlang release workflow uploads `.fc44`, `.fc45` and `.fc46` RPMs.
+The scheduled importer discovers these assets, preserves the newest package per
+Fedora release and architecture, and generates `fedora/<release>/repodata/`.
+Fedora 46 builds require its container and package repositories to be available.
+An empty release index does not fall back to another Fedora's packages.
+
+To regenerate and validate the release indexes locally:
+
+```bash
+python3 scripts/fedora-repos.py
+python3 scripts/validate-repo.py
+```
+
 ## Harbor Town Rollabout
 
 With the Yeager RPM repository enabled, run `sudo dnf install harbortown`.
@@ -51,7 +80,8 @@ sudo dnf install gnomojo
 sudo dnf install ordverk svlang hunspell-sv aspell-sv swedish-tm swedish-foss-terminology po-translate
 ```
 
-The mirror keeps the newest version of each package per architecture.
+The mirror keeps the newest version of each package per architecture and,
+for svlang and python3-fluent-syntax, per Fedora release.
 Imports compare package metadata using native version ordering and remove
 superseded release pins. Upstream GitHub release assets are unaffected.
 See [the active release manifest](maintenance/release-assets.json) for pinned downloads.
@@ -99,7 +129,7 @@ sudo dnf install obd2-viewer
 
 <!-- package-list:start -->
 
-**171 package entries** from the DNF index. Updated automatically on each import.
+**169 package entries** from the DNF index. Updated automatically on each import.
 
 Package mirror links point to the packaged file when no public source repository is known.
 
@@ -223,7 +253,6 @@ Package mirror links point to the packaged file when no public source repository
 | `pronounceit` | `0.2.0-1` | `x86_64` | Practice pronunciation with visual feedback | [yeager/PronounceIt](https://github.com/yeager/PronounceIt) |
 | `python-l10n-lint` | `1.21.4-1.fc44` | `src` | Python source package for translation checks | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
 | `python-svlang` | `0.2.2-1.fc44` | `src` | Python source package for Swedish language checks | [yeager/svlang](https://github.com/yeager/svlang) |
-| `python3-fluent-syntax` | `0.19.0-1.fc44` | `noarch` | Parser for Mozilla Fluent translations in Python 3 | [projectfluent/python-fluent](https://github.com/projectfluent/python-fluent) |
 | `python3-l10n-lint` | `1.21.4-1.fc44` | `noarch` | Python library for checking translation files | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
 | `python3-svlang` | `0.2.2-1.fc44` | `noarch` | Python library for Swedish language checks | [yeager/svlang](https://github.com/yeager/svlang) |
 | `raknestod` | `0.1.0-2.fc43` | `noarch` | Visual math for children with IF | [yeager/raknestod](https://github.com/yeager/raknestod) |
@@ -254,7 +283,6 @@ Package mirror links point to the packaged file when no public source repository
 | `stegvisaren` | `0.1.0-2.fc43` | `noarch` | Break down tasks into visual steps for children with ADHD/autism | [yeager/stegvisaren](https://github.com/yeager/stegvisaren) |
 | `storymaker` | `0.1.0-1` | `noarch` | Create interactive stories with pictograms | [yeager/StoryMaker](https://github.com/yeager/StoryMaker) |
 | `storymaker` | `0.2.0-1` | `x86_64` | Create interactive stories with pictograms | [yeager/StoryMaker](https://github.com/yeager/StoryMaker) |
-| `svlang` | `0.3.6-3.fc44` | `noarch` | Check Swedish spelling, grammar and style | [yeager/svlang](https://github.com/yeager/svlang) |
 | `swedish-foss-terminology` | `20261217-1` | `noarch` | Swedish terminology for free and open source software | [yeager/swedish-foss-terminology](https://github.com/yeager/swedish-foss-terminology) |
 | `swedish-tm` | `20261217-2` | `noarch` | English to Swedish translation memories for free software | [yeager/swedish-tm](https://github.com/yeager/swedish-tm) |
 | `sysinfo-gtk` | `0.1.3-1` | `noarch` | GTK4/Adwaita system information and benchmark tool | [yeager/sysinfo-gtk](https://github.com/yeager/sysinfo-gtk) |

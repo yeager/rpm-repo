@@ -28,6 +28,10 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y rpm python3-rpm createrepo-c zstd
+      - name: Test cross-Fedora package retention
+        run: /usr/bin/python3 scripts/test-fedora-repos.py
+      - name: Discover Fedora svlang release assets
+        run: python3 scripts/refresh-svlang-assets.py
       - name: Import pinned release assets and rebuild metadata
         run: /usr/bin/python3 scripts/import-release-rpms.py
       - name: Mirror and index Harbor Town Rollabout
@@ -52,7 +56,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add packages repodata README.md
+          git add packages repodata fedora README.md
           git add maintenance/release-assets.json
           if git diff --cached --quiet; then
             echo "No repository changes to publish."

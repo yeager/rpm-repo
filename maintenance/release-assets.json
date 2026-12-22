@@ -446,22 +446,6 @@
     "sha256": "25fca88347f5ad7c956060b8332209524013f5ea98652d598a83da22bfb00465"
   },
   {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.6",
-    "name": "python3-fluent-syntax-0.19.0-1.fc44.noarch.rpm",
-    "size": 56641,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/python3-fluent-syntax-0.19.0-1.fc44.noarch.rpm",
-    "sha256": "a87af1034e1a8a42626ef630db15dc0ad8c3ec2f3d9db14fd49ba164aebaa5f4"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.6",
-    "name": "svlang-0.3.6-3.fc44.noarch.rpm",
-    "size": 1112252,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/svlang-0.3.6-3.fc44.noarch.rpm",
-    "sha256": "c84a9dba6b89b0e23120928c8d959aa2acf09fb97e45cd8460d43e32d5798eb7"
-  },
-  {
     "repo": "yeager/swedish-foss-terminology",
     "tag": "v1.1.4",
     "name": "swedish-foss-terminology-20261217-1.noarch.rpm",
@@ -523,5 +507,53 @@
     "size": 22549,
     "url": "https://github.com/yeager/zigbee-manager/releases/download/v0.1.5/zigbee-manager-0.1.5-1.noarch.rpm",
     "sha256": "62966adf63e6ec02a87aae2dd5f508c38a05c14170812984743788df5c9819c3"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.6",
+    "name": "python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
+    "size": 56103,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
+    "sha256": "5b928774a3457aa4c52a5cf905682718dc7d86d2ca6b4faa4dff1bd3b9564d65"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.6",
+    "name": "python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
+    "size": 56395,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
+    "sha256": "da3cfb1ace97f485fab254077e4fa2635e74a8ea020315de044f8c67b1bb39b8"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.6",
+    "name": "python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
+    "size": 56394,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
+    "sha256": "20423cf5d56c118f21b784bcd57ff4a9defb018cbdcc9e00be6d1beae24f4bca"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.6",
+    "name": "svlang-0.3.6-4.fc44.noarch.rpm",
+    "size": 1210999,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/svlang-0.3.6-4.fc44.noarch.rpm",
+    "sha256": "cf111727b0de2935882b767b6c41b76d7a4408e9a9f35a788ad388d98a780032"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.6",
+    "name": "svlang-0.3.6-4.fc45.noarch.rpm",
+    "size": 1210975,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/svlang-0.3.6-4.fc45.noarch.rpm",
+    "sha256": "dc1c3e4ee910e2e75b7f20494624f5efb69eb4e76ac5cb762e05989350405767"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.6",
+    "name": "svlang-0.3.6-4.fc46.noarch.rpm",
+    "size": 1210888,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/svlang-0.3.6-4.fc46.noarch.rpm",
+    "sha256": "a5bd4c1308baf232639a73663a87289e91ccf6d9756b5f963bb7393c4ec5be61"
   }
 ]

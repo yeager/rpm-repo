@@ -31,7 +31,7 @@ def main():
         shutil.copyfileobj(payload, target)
     try:
         subprocess.run(
-            ["createrepo_c", "--update", "--no-database", "--general-compress-type", "gz", str(ROOT)],
+            ["createrepo_c", "--update", "--excludes", "fedora/*", "--excludes", "packages/svlang-*", "--excludes", "packages/python3-fluent-syntax-*", "--no-database", "--general-compress-type", "gz", str(ROOT)],
             check=True,
         )
     finally:
