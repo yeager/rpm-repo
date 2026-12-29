@@ -486,27 +486,27 @@
   },
   {
     "repo": "yeager/svlang",
-    "tag": "v0.3.6",
+    "tag": "v0.3.7",
     "name": "python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
-    "size": 56103,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
-    "sha256": "5b928774a3457aa4c52a5cf905682718dc7d86d2ca6b4faa4dff1bd3b9564d65"
+    "size": 56107,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
+    "sha256": "9de9bf781fc3396bd2c6acc646ae7a0caef1d64a5e8b6802ad74e3028e869afd"
   },
   {
     "repo": "yeager/svlang",
-    "tag": "v0.3.6",
+    "tag": "v0.3.7",
     "name": "python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
-    "size": 56395,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
-    "sha256": "da3cfb1ace97f485fab254077e4fa2635e74a8ea020315de044f8c67b1bb39b8"
+    "size": 56408,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
+    "sha256": "2a508bb05840e7ca56fae5b97cba5e30161c45561b9b74aa24b106826dee697b"
   },
   {
     "repo": "yeager/svlang",
-    "tag": "v0.3.6",
+    "tag": "v0.3.7",
     "name": "python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
-    "size": 56394,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
-    "sha256": "20423cf5d56c118f21b784bcd57ff4a9defb018cbdcc9e00be6d1beae24f4bca"
+    "size": 56411,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
+    "sha256": "7d133ca0850b2539be5ee74826660a1a7f3472a9ac5c47594433a10e1fbf2c25"
   },
   {
     "repo": "yeager/l10n-lint",

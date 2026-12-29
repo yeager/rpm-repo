@@ -200,15 +200,15 @@ Package mirror links point to the packaged file when no public source repository
 | `hardware` | `0.2.2-1` | `noarch` | GNOME app for hardware and driver inventory | [yeager/hardware](https://github.com/yeager/hardware) |
 | `homehelper` | `0.1.0-1` | `noarch` | Visual instructions for household tasks | [yeager/HomeHelper](https://github.com/yeager/HomeHelper) |
 | `homehelper` | `0.2.0-1` | `x86_64` | Visual instructions for household tasks | [yeager/HomeHelper](https://github.com/yeager/HomeHelper) |
-| `hunspell-sv` | `2026.12.17-1` | `noarch` | Swedish spelling dictionary for Hunspell | [yeager/hunspell-sv](https://github.com/yeager/hunspell-sv) |
+| `hunspell-sv` | `2026.12.29-1` | `noarch` | Swedish spelling dictionary for Hunspell | [yeager/hunspell-sv](https://github.com/yeager/hunspell-sv) |
 | `ilskehanteraren` | `0.1.0-2.fc43` | `noarch` | Step-by-step anger management for children with NPF | [yeager/ilskehanteraren](https://github.com/yeager/ilskehanteraren) |
 | `iphone-import` | `0.1.1-1` | `noarch` | Browse iPhones in GNOME Files and import photos and videos | [yeager/iphone-import](https://github.com/yeager/iphone-import) |
 | `kanslokartan` | `0.1.8-1` | `noarch` | Emotion recognition and journal for autism and ADHD | [yeager/kanslokartan](https://github.com/yeager/kanslokartan) |
 | `kladvaljaren` | `0.1.0-2.fc43` | `noarch` | Choose clothes by weather for children | [yeager/kladvaljaren](https://github.com/yeager/kladvaljaren) |
 | `klocklararen` | `0.1.0-2.fc43` | `noarch` | Learn to read the clock for children with IF | [yeager/klocklararen](https://github.com/yeager/klocklararen) |
-| `l10n-conv` | `1.0.9-2.fc43` | `noarch` | Convert, validate and compile localization files | [yeager/l10n-conv](https://github.com/yeager/l10n-conv) |
+| `l10n-conv` | `1.0.11-1` | `noarch` | Convert, validate and compile localization files | [yeager/l10n-conv](https://github.com/yeager/l10n-conv) |
 | `l10n-glossary` | `0.2.11-1` | `noarch` | Glossary editor for localization — manage term lists, flag inconsistencies | [yeager/l10n-glossary](https://github.com/yeager/l10n-glossary) |
-| `l10n-lint` | `1.23.37-1` | `noarch` | Swedish localization l10n-lint | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
+| `l10n-lint` | `1.23.38-1` | `noarch` | Linter for localization files | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
 | `l10n-preview` | `0.2.8-1` | `noarch` | Preview PO/TS translations in simulated UI elements | [yeager/l10n-preview](https://github.com/yeager/l10n-preview) |
 | `langpack-inspector` | `0.2.10-1` | `noarch` | GTK4/Adwaita app to inspect Ubuntu language packs and find missing translations | [yeager/langpack-inspector](https://github.com/yeager/langpack-inspector) |
 | `levande-screensaver` | `0.1.0-1` | `noarch` | Animated screensavers for GNOME | [yeager/levande-screensaver](https://github.com/yeager/levande-screensaver) |
@@ -291,7 +291,7 @@ Package mirror links point to the packaged file when no public source repository
 | `stegvisaren` | `0.1.0-2.fc43` | `noarch` | Break down tasks into visual steps for children with ADHD/autism | [yeager/stegvisaren](https://github.com/yeager/stegvisaren) |
 | `storymaker` | `0.1.0-1` | `noarch` | Create interactive stories with pictograms | [yeager/StoryMaker](https://github.com/yeager/StoryMaker) |
 | `storymaker` | `0.2.0-1` | `x86_64` | Create interactive stories with pictograms | [yeager/StoryMaker](https://github.com/yeager/StoryMaker) |
-| `swedish-foss-terminology` | `20261217-1` | `noarch` | Swedish terminology for free and open source software | [yeager/swedish-foss-terminology](https://github.com/yeager/swedish-foss-terminology) |
+| `swedish-foss-terminology` | `20261229-1` | `noarch` | Swedish terminology for free and open source software | [yeager/swedish-foss-terminology](https://github.com/yeager/swedish-foss-terminology) |
 | `swedish-tm` | `20261217-2` | `noarch` | English to Swedish translation memories for free software | [yeager/swedish-tm](https://github.com/yeager/swedish-tm) |
 | `sysinfo-gtk` | `0.1.3-1` | `noarch` | GTK4/Adwaita system information and benchmark tool | [yeager/sysinfo-gtk](https://github.com/yeager/sysinfo-gtk) |
 | `talrytmen` | `0.1.1-1` | `noarch` | Speech rhythm and prosody training for verbal dyspraxia | [yeager/talrytmen](https://github.com/yeager/talrytmen) |
