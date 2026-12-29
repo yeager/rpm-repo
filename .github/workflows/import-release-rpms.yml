@@ -30,6 +30,10 @@ jobs:
           sudo apt-get install -y rpm python3-rpm createrepo-c zstd
       - name: Test cross-Fedora package retention
         run: /usr/bin/python3 scripts/test-fedora-repos.py
+      - name: Refresh localization tool release pins
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh-l10n-assets.py
       - name: Discover Fedora svlang release assets
         run: python3 scripts/refresh-svlang-assets.py
       - name: Import pinned release assets and rebuild metadata
