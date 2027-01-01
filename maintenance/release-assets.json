@@ -510,11 +510,11 @@
   },
   {
     "repo": "yeager/l10n-lint",
-    "tag": "v1.23.38",
-    "name": "l10n-lint-1.23.38-1.noarch.rpm",
-    "size": 156736,
-    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.38/l10n-lint-1.23.38-1.noarch.rpm",
-    "sha256": "1385d47d0d3bf5be22108dd4a32a767ce4c44b6dd1fca23a9ea38f717e00d8e6"
+    "tag": "v1.23.39",
+    "name": "l10n-lint-1.23.39-1.noarch.rpm",
+    "size": 156086,
+    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.39/l10n-lint-1.23.39-1.noarch.rpm",
+    "sha256": "8adf55615f332e031708a71ac8ffafd8a99bbbf1c5bcb0cefa47556bdb3a7632"
   },
   {
     "repo": "yeager/svlang",
