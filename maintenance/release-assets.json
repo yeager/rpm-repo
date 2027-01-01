@@ -486,27 +486,27 @@
   },
   {
     "repo": "yeager/svlang",
-    "tag": "v0.3.7",
+    "tag": "v0.3.8",
     "name": "python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
-    "size": 56107,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
-    "sha256": "9de9bf781fc3396bd2c6acc646ae7a0caef1d64a5e8b6802ad74e3028e869afd"
+    "size": 56090,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
+    "sha256": "a48d1ab11323c9f7d005926b79dada1e63aaaf07b748b491ec596cd1f6b58010"
   },
   {
     "repo": "yeager/svlang",
-    "tag": "v0.3.7",
+    "tag": "v0.3.8",
     "name": "python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
-    "size": 56408,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
-    "sha256": "2a508bb05840e7ca56fae5b97cba5e30161c45561b9b74aa24b106826dee697b"
+    "size": 56414,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
+    "sha256": "3bc33afb1ecb249f5dc2259a1acc2ef9dff86528f82095011117c8fcc7935c00"
   },
   {
     "repo": "yeager/svlang",
-    "tag": "v0.3.7",
+    "tag": "v0.3.8",
     "name": "python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
-    "size": 56411,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
-    "sha256": "7d133ca0850b2539be5ee74826660a1a7f3472a9ac5c47594433a10e1fbf2c25"
+    "size": 56421,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
+    "sha256": "5074020da84a2a6614a5eed97764a94af860603e80b949f5798159ba9beec53d"
   },
   {
     "repo": "yeager/l10n-lint",
@@ -518,27 +518,27 @@
   },
   {
     "repo": "yeager/svlang",
-    "tag": "v0.3.7",
-    "name": "svlang-0.3.7-4.fc44.noarch.rpm",
-    "size": 1210796,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/svlang-0.3.7-4.fc44.noarch.rpm",
-    "sha256": "59dbb8c19419b382270891b61ae5fcdaff8abb0f6afe284c43ac37ab9a59571a"
+    "tag": "v0.3.8",
+    "name": "svlang-0.3.8-1.fc44.noarch.rpm",
+    "size": 1206584,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang-0.3.8-1.fc44.noarch.rpm",
+    "sha256": "ffc65b50fdedbfd4911aafa429cdceb38b6b988eed7e7d1a888ef09d089e4e2a"
   },
   {
     "repo": "yeager/svlang",
-    "tag": "v0.3.7",
-    "name": "svlang-0.3.7-4.fc45.noarch.rpm",
-    "size": 1210948,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/svlang-0.3.7-4.fc45.noarch.rpm",
-    "sha256": "a5a909b659f897d7a08a47dbac229bd9e7683366838039c3ec658fbc3923dcaa"
+    "tag": "v0.3.8",
+    "name": "svlang-0.3.8-1.fc45.noarch.rpm",
+    "size": 1206611,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang-0.3.8-1.fc45.noarch.rpm",
+    "sha256": "dd4b6aafe9dcc6ab4cf4a90beac57074ee44bd018e3af11dc4124ff2592a2328"
   },
   {
     "repo": "yeager/svlang",
-    "tag": "v0.3.7",
-    "name": "svlang-0.3.7-4.fc46.noarch.rpm",
-    "size": 1210832,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/svlang-0.3.7-4.fc46.noarch.rpm",
-    "sha256": "a12f7dad9c18095678f3b975d784f8bb2af89c758e2e76651d89bf0a8e711098"
+    "tag": "v0.3.8",
+    "name": "svlang-0.3.8-1.fc46.noarch.rpm",
+    "size": 1206611,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang-0.3.8-1.fc46.noarch.rpm",
+    "sha256": "8fb64625321d49eb3c48fe4fdf09f4edfa9d3770dce3fd13c746b1e49e91290f"
   },
   {
     "repo": "yeager/hunspell-sv",
