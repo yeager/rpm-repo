@@ -1,12 +1,5 @@
 [
   {
-    "repo": "yeager/OpenCaptive",
-    "tag": "v1.1.127",
-    "name": "opencaptive-1.1.127.x86_64.rpm",
-    "size": 5529219,
-    "url": "https://github.com/yeager/OpenCaptive/releases/download/v1.1.127/opencaptive-1.1.127.x86_64.rpm"
-  },
-  {
     "repo": "yeager/anpr-viewer",
     "tag": "v0.4.1",
     "name": "anpr-viewer-0.4.1-1.noarch.rpm",
@@ -196,6 +189,14 @@
     "sha256": "4c5e8911b3e6a146e0c442c3a36c88f02a087a6424c84d524a189d49218574b7"
   },
   {
+    "repo": "yeager/hunspell-sv",
+    "tag": "v2026.12.29",
+    "name": "hunspell-sv-2026.12.29-1.noarch.rpm",
+    "size": 2094648,
+    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.29/hunspell-sv-2026.12.29-1.noarch.rpm",
+    "sha256": "9aeca75cf11ef95d4f64abb92f82d044c4bef6cc1e81dfd01e96b397e905b934"
+  },
+  {
     "repo": "yeager/kanslokartan",
     "tag": "v0.1.8",
     "name": "kanslokartan-0.1.8-1.noarch.rpm",
@@ -204,12 +205,28 @@
     "sha256": "898a5e52ffd82a671fd3b57c98393bd237e06897577d73e3f513cd73e22a9642"
   },
   {
+    "repo": "yeager/l10n-conv",
+    "tag": "v1.0.11",
+    "name": "l10n-conv-1.0.11-1.noarch.rpm",
+    "size": 24282,
+    "url": "https://github.com/yeager/l10n-conv/releases/download/v1.0.11/l10n-conv-1.0.11-1.noarch.rpm",
+    "sha256": "95a997dd34e29a2068aede0ca67294e824a1af9f764a659d0a6b3fef401c0edd"
+  },
+  {
     "repo": "yeager/l10n-glossary",
     "tag": "v0.2.11",
     "name": "l10n-glossary-0.2.11-1.noarch.rpm",
     "size": 42826,
     "url": "https://github.com/yeager/l10n-glossary/releases/download/v0.2.11/l10n-glossary-0.2.11-1.noarch.rpm",
     "sha256": "45c4610bdc20a05aba4a9db665cded197c5edcfd81eaf2cc607abb41fc0aea5a"
+  },
+  {
+    "repo": "yeager/l10n-lint",
+    "tag": "v1.23.39",
+    "name": "l10n-lint-1.23.39-1.noarch.rpm",
+    "size": 156086,
+    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.39/l10n-lint-1.23.39-1.noarch.rpm",
+    "sha256": "8adf55615f332e031708a71ac8ffafd8a99bbbf1c5bcb0cefa47556bdb3a7632"
   },
   {
     "repo": "yeager/l10n-preview",
@@ -322,6 +339,13 @@
     "url": "https://github.com/yeager/obd2-viewer/releases/download/v0.3.0/obd2-viewer-0.3.0-1.noarch.rpm"
   },
   {
+    "repo": "yeager/OpenCaptive",
+    "tag": "v1.1.127",
+    "name": "opencaptive-1.1.127.x86_64.rpm",
+    "size": 5529219,
+    "url": "https://github.com/yeager/OpenCaptive/releases/download/v1.1.127/opencaptive-1.1.127.x86_64.rpm"
+  },
+  {
     "repo": "yeager/ordparaden",
     "tag": "v0.1.1",
     "name": "ordparaden-0.1.1-1.noarch.rpm",
@@ -401,17 +425,19 @@
   },
   {
     "repo": "yeager/signal-lantern",
-    "tag": "v0.1.0",
-    "name": "signal-lantern-0.1.0-1.fc43.noarch.rpm",
-    "size": 61785,
-    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.1.0/signal-lantern-0.1.0-1.fc43.noarch.rpm"
+    "tag": "v0.1.1",
+    "name": "signal-lantern-0.1.1-1.fc43.noarch.rpm",
+    "size": 76384,
+    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.1.1/signal-lantern-0.1.1-1.fc43.noarch.rpm",
+    "sha256": "d6fb6c8e632058ed96d3cebdd734890d766a3d74c754fd1b82d0e88c618b77eb"
   },
   {
     "repo": "yeager/signal-lantern",
-    "tag": "v0.1.0",
-    "name": "signal-lantern-0.1.0-1.fc43.src.rpm",
-    "size": 119769,
-    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.1.0/signal-lantern-0.1.0-1.fc43.src.rpm"
+    "tag": "v0.1.1",
+    "name": "signal-lantern-0.1.1-1.fc43.src.rpm",
+    "size": 138830,
+    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.1.1/signal-lantern-0.1.1-1.fc43.src.rpm",
+    "sha256": "bf3df0962059e145a1afcc407fe08e7a347ea796ff9915d12027710cc83cd344"
   },
   {
     "repo": "yeager/snap-l10n",
@@ -428,6 +454,62 @@
     "size": 27568,
     "url": "https://github.com/yeager/socialaberattelser/releases/download/v0.1.8/socialaberattelser-0.1.8-1.noarch.rpm",
     "sha256": "25fca88347f5ad7c956060b8332209524013f5ea98652d598a83da22bfb00465"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.8",
+    "name": "python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
+    "size": 56090,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
+    "sha256": "a48d1ab11323c9f7d005926b79dada1e63aaaf07b748b491ec596cd1f6b58010"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.8",
+    "name": "python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
+    "size": 56414,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
+    "sha256": "3bc33afb1ecb249f5dc2259a1acc2ef9dff86528f82095011117c8fcc7935c00"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.8",
+    "name": "python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
+    "size": 56421,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
+    "sha256": "5074020da84a2a6614a5eed97764a94af860603e80b949f5798159ba9beec53d"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.8",
+    "name": "svlang-0.3.8-1.fc44.noarch.rpm",
+    "size": 1206584,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang-0.3.8-1.fc44.noarch.rpm",
+    "sha256": "ffc65b50fdedbfd4911aafa429cdceb38b6b988eed7e7d1a888ef09d089e4e2a"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.8",
+    "name": "svlang-0.3.8-1.fc45.noarch.rpm",
+    "size": 1206611,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang-0.3.8-1.fc45.noarch.rpm",
+    "sha256": "dd4b6aafe9dcc6ab4cf4a90beac57074ee44bd018e3af11dc4124ff2592a2328"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.8",
+    "name": "svlang-0.3.8-1.fc46.noarch.rpm",
+    "size": 1206611,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang-0.3.8-1.fc46.noarch.rpm",
+    "sha256": "8fb64625321d49eb3c48fe4fdf09f4edfa9d3770dce3fd13c746b1e49e91290f"
+  },
+  {
+    "repo": "yeager/swedish-foss-terminology",
+    "tag": "v1.1.7",
+    "name": "swedish-foss-terminology-20261229-1.noarch.rpm",
+    "size": 28370501,
+    "url": "https://github.com/yeager/swedish-foss-terminology/releases/download/v1.1.7/swedish-foss-terminology-20261229-1.noarch.rpm",
+    "sha256": "f589449debca7786dfbdd69faef9676cfb22efb0678820c941867908d8312be5"
   },
   {
     "repo": "yeager/swedish-tm",
@@ -483,85 +565,5 @@
     "size": 22549,
     "url": "https://github.com/yeager/zigbee-manager/releases/download/v0.1.5/zigbee-manager-0.1.5-1.noarch.rpm",
     "sha256": "62966adf63e6ec02a87aae2dd5f508c38a05c14170812984743788df5c9819c3"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.8",
-    "name": "python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
-    "size": 56090,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/python3-fluent-syntax-0.19.0-2.fc44.noarch.rpm",
-    "sha256": "a48d1ab11323c9f7d005926b79dada1e63aaaf07b748b491ec596cd1f6b58010"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.8",
-    "name": "python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
-    "size": 56414,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/python3-fluent-syntax-0.19.0-2.fc45.noarch.rpm",
-    "sha256": "3bc33afb1ecb249f5dc2259a1acc2ef9dff86528f82095011117c8fcc7935c00"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.8",
-    "name": "python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
-    "size": 56421,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/python3-fluent-syntax-0.19.0-2.fc46.noarch.rpm",
-    "sha256": "5074020da84a2a6614a5eed97764a94af860603e80b949f5798159ba9beec53d"
-  },
-  {
-    "repo": "yeager/l10n-lint",
-    "tag": "v1.23.39",
-    "name": "l10n-lint-1.23.39-1.noarch.rpm",
-    "size": 156086,
-    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.39/l10n-lint-1.23.39-1.noarch.rpm",
-    "sha256": "8adf55615f332e031708a71ac8ffafd8a99bbbf1c5bcb0cefa47556bdb3a7632"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.8",
-    "name": "svlang-0.3.8-1.fc44.noarch.rpm",
-    "size": 1206584,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang-0.3.8-1.fc44.noarch.rpm",
-    "sha256": "ffc65b50fdedbfd4911aafa429cdceb38b6b988eed7e7d1a888ef09d089e4e2a"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.8",
-    "name": "svlang-0.3.8-1.fc45.noarch.rpm",
-    "size": 1206611,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang-0.3.8-1.fc45.noarch.rpm",
-    "sha256": "dd4b6aafe9dcc6ab4cf4a90beac57074ee44bd018e3af11dc4124ff2592a2328"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.8",
-    "name": "svlang-0.3.8-1.fc46.noarch.rpm",
-    "size": 1206611,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang-0.3.8-1.fc46.noarch.rpm",
-    "sha256": "8fb64625321d49eb3c48fe4fdf09f4edfa9d3770dce3fd13c746b1e49e91290f"
-  },
-  {
-    "repo": "yeager/hunspell-sv",
-    "tag": "v2026.12.29",
-    "name": "hunspell-sv-2026.12.29-1.noarch.rpm",
-    "size": 2094648,
-    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.29/hunspell-sv-2026.12.29-1.noarch.rpm",
-    "sha256": "9aeca75cf11ef95d4f64abb92f82d044c4bef6cc1e81dfd01e96b397e905b934"
-  },
-  {
-    "repo": "yeager/swedish-foss-terminology",
-    "tag": "v1.1.7",
-    "name": "swedish-foss-terminology-20261229-1.noarch.rpm",
-    "size": 28370501,
-    "url": "https://github.com/yeager/swedish-foss-terminology/releases/download/v1.1.7/swedish-foss-terminology-20261229-1.noarch.rpm",
-    "sha256": "f589449debca7786dfbdd69faef9676cfb22efb0678820c941867908d8312be5"
-  },
-  {
-    "repo": "yeager/l10n-conv",
-    "tag": "v1.0.11",
-    "name": "l10n-conv-1.0.11-1.noarch.rpm",
-    "size": 24282,
-    "url": "https://github.com/yeager/l10n-conv/releases/download/v1.0.11/l10n-conv-1.0.11-1.noarch.rpm",
-    "sha256": "95a997dd34e29a2068aede0ca67294e824a1af9f764a659d0a6b3fef401c0edd"
   }
 ]
