@@ -196,7 +196,7 @@ Package mirror links point to the packaged file when no public source repository
 | `grammarbuddy` | `0.1.0-1` | `noarch` | Practice Swedish grammar with explained corrections | [yeager/GrammarBuddy](https://github.com/yeager/GrammarBuddy) |
 | `grammarbuddy` | `0.2.0-1` | `x86_64` | Practice Swedish grammar with explained corrections | [yeager/GrammarBuddy](https://github.com/yeager/GrammarBuddy) |
 | `ha-l10n` | `0.2.4-2.fc43` | `noarch` | Home Assistant translation status dashboard | [yeager/ha-l10n](https://github.com/yeager/ha-l10n) |
-| `harbortown` | `0.3.12-1` | `x86_64` | Harbor Town Rollabout family driving and exploration game | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
+| `harbortown` | `0.3.13-1` | `x86_64` | Harbor Town Rollabout family driving and exploration game | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
 | `hardware` | `0.2.2-1` | `noarch` | GNOME app for hardware and driver inventory | [yeager/hardware](https://github.com/yeager/hardware) |
 | `homehelper` | `0.1.0-1` | `noarch` | Visual instructions for household tasks | [yeager/HomeHelper](https://github.com/yeager/HomeHelper) |
 | `homehelper` | `0.2.0-1` | `x86_64` | Visual instructions for household tasks | [yeager/HomeHelper](https://github.com/yeager/HomeHelper) |
@@ -278,8 +278,8 @@ Package mirror links point to the packaged file when no public source repository
 | `scummvm-gtk` | `0.2.3-2.fc43` | `noarch` | GTK4/Adwaita frontend for ScummVM | [yeager/scummvm-gtk](https://github.com/yeager/scummvm-gtk) |
 | `sensorysafe` | `0.1.0-1` | `noarch` | Map places with high levels of noise, light or crowding | [yeager/SensorySafe](https://github.com/yeager/SensorySafe) |
 | `sensorysafe` | `0.2.0-1` | `x86_64` | Map places with high levels of noise, light or crowding | [yeager/SensorySafe](https://github.com/yeager/SensorySafe) |
-| `signal-lantern` | `0.1.0-1.fc43` | `noarch` | GTK 4 desktop helper for common Linux system problems | [yeager/signal-lantern](https://github.com/yeager/signal-lantern) |
-| `signal-lantern` | `0.1.0-1.fc43` | `src` | GTK 4 desktop helper for common Linux system problems | [yeager/signal-lantern](https://github.com/yeager/signal-lantern) |
+| `signal-lantern` | `0.1.1-1.fc43` | `noarch` | GTK 4 desktop helper for common Linux system problems | [yeager/signal-lantern](https://github.com/yeager/signal-lantern) |
+| `signal-lantern` | `0.1.1-1.fc43` | `src` | GTK 4 desktop helper for common Linux system problems | [yeager/signal-lantern](https://github.com/yeager/signal-lantern) |
 | `signbridge` | `0.1.0-1` | `noarch` | Camera-based sign recognition and text display | [yeager/SignBridge](https://github.com/yeager/SignBridge) |
 | `signbridge` | `0.2.0-1` | `x86_64` | Camera-based sign recognition and text display | [yeager/SignBridge](https://github.com/yeager/SignBridge) |
 | `simplemail` | `0.1.0-1` | `noarch` | Email client with pictograms and text-to-speech | [yeager/SimpleMail](https://github.com/yeager/SimpleMail) |
