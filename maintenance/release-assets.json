@@ -401,19 +401,19 @@
   },
   {
     "repo": "yeager/signal-lantern",
-    "tag": "v0.1.1",
-    "name": "signal-lantern-0.1.1-1.fc43.noarch.rpm",
-    "size": 76384,
-    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.1.1/signal-lantern-0.1.1-1.fc43.noarch.rpm",
-    "sha256": "d6fb6c8e632058ed96d3cebdd734890d766a3d74c754fd1b82d0e88c618b77eb"
+    "tag": "v0.3.0",
+    "name": "signal-lantern-0.3.0-1.fc43.noarch.rpm",
+    "size": 270389,
+    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.3.0/signal-lantern-0.3.0-1.fc43.noarch.rpm",
+    "sha256": "98e8066ad367ff68a4be74135072fb34cf79822e90e527e3806cb6a341d577bc"
   },
   {
     "repo": "yeager/signal-lantern",
-    "tag": "v0.1.1",
-    "name": "signal-lantern-0.1.1-1.fc43.src.rpm",
-    "size": 138830,
-    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.1.1/signal-lantern-0.1.1-1.fc43.src.rpm",
-    "sha256": "bf3df0962059e145a1afcc407fe08e7a347ea796ff9915d12027710cc83cd344"
+    "tag": "v0.3.0",
+    "name": "signal-lantern-0.3.0-1.fc43.src.rpm",
+    "size": 328421,
+    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.3.0/signal-lantern-0.3.0-1.fc43.src.rpm",
+    "sha256": "46d82ec9b70f38e109d68ded7175a7dc8c0b49c53f1eae2e7a5dce548695e102"
   },
   {
     "repo": "yeager/snap-l10n",
